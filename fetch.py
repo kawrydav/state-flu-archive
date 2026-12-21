@@ -1,6 +1,8 @@
 """Save a new copy of every dataset that has changed.   python fetch.py [--check]   (--check: fetch, but save nothing)"""
 import csv
 import io
+from concurrent.futures import ThreadPoolExecutor
+from datetime import timedelta
 import json
 import sys
 import time
@@ -47,11 +49,36 @@ def arcgis_table(source):
     return [fields] + rows, datetime.fromtimestamp(edited / 1000, timezone.utc) if edited else None
 
 
-READERS = {"arcgis_table": arcgis_table}
+def nasa_power_points(source):
+    """Daily weather at fixed points, for the last few days. NASA's newest days are quick estimates that it later
+    replaces with final values, so each copy records what was known when it was fetched."""
+    points = list(csv.DictReader((source["folder"] / source["points"]).open(encoding="utf-8")))
+    end = datetime.now(timezone.utc).date()
+    start = end - timedelta(days=source["days"] - 1)
+    params = source["parameters"]
+
+    def one(p):
+        data = get_json(source["url"] + "?" + urllib.parse.urlencode({
+            "parameters": ",".join(params), "community": source["community"], "latitude": p["latitude"],
+            "longitude": p["longitude"], "start": f"{start:%Y%m%d}", "end": f"{end:%Y%m%d}", "format": "JSON"}))
+        values = data["properties"]["parameter"]
+        missing = data.get("header", {}).get("fill_value", -999)
+        days = sorted(values[params[0]])
+        return [[p["location"], f"{d[:4]}-{d[4:6]}-{d[6:]}"] + ["" if values[k][d] == missing else values[k][d] for k in params]
+                for d in days]
+
+    with ThreadPoolExecutor(4) as pool:
+        rows = [r for part in pool.map(one, points) for r in part]
+    if not rows:
+        raise ValueError("no weather returned")
+    return [["location", "date"] + params] + rows, None
+
+
+READERS = {"arcgis_table": arcgis_table, "nasa_power_points": nasa_power_points}
 
 
 def save(folder, check=False):
-    source = tomllib.loads((folder / "dataset.toml").read_text(encoding="utf-8"))
+    source = tomllib.loads((folder / "dataset.toml").read_text(encoding="utf-8")) | {"folder": folder}
     rows, updated = READERS[source["type"]](source)
     out = io.StringIO()
     csv.writer(out, lineterminator="\n").writerows(rows)

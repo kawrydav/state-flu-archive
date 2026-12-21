@@ -1,0 +1,6 @@
+type = "nasa_power_points"
+url = "https://power.larc.nasa.gov/api/temporal/daily/point"
+points = "points.csv"           # one point per state
+parameters = ["T2M", "QV2M"]
+community = "AG"
+days = 30                       # each copy holds the last 30 days, so revisions to recent days are captured

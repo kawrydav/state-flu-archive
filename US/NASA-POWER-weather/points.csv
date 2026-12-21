@@ -1,0 +1,53 @@
+location,fips,name,latitude,longitude
+AL,01,Alabama,33.0162,-86.7534
+AK,02,Alaska,61.4089,-148.9615
+AZ,04,Arizona,33.3714,-111.8825
+AR,05,Arkansas,35.1993,-92.7132
+CA,06,California,35.491,-119.3479
+CO,08,Colorado,39.5347,-105.1854
+CT,09,Connecticut,41.4928,-72.8787
+DE,10,Delaware,39.3336,-75.5477
+DC,11,District of Columbia,38.9102,-77.014
+FL,12,Florida,27.8393,-81.636
+GA,13,Georgia,33.4107,-83.8912
+HI,15,Hawaii,21.1124,-157.4853
+ID,16,Idaho,44.2205,-115.2246
+IL,17,Illinois,41.3121,-88.373
+IN,18,Indiana,40.1442,-86.2516
+IA,19,Iowa,41.9366,-93.0372
+KS,20,Kansas,38.481,-96.4093
+KY,21,Kentucky,37.8383,-85.2613
+LA,22,Louisiana,30.6962,-91.4743
+ME,23,Maine,44.2674,-69.7646
+MD,24,Maryland,39.1366,-76.8022
+MA,25,Massachusetts,42.2737,-71.3504
+MI,26,Michigan,42.8647,-84.2132
+MN,27,Minnesota,45.19,-93.5588
+MS,28,Mississippi,32.5754,-89.5663
+MO,29,Missouri,38.4329,-92.2349
+MT,30,Montana,46.7605,-111.3186
+NE,31,Nebraska,41.1679,-97.2221
+NV,32,Nevada,37.0159,-116.1738
+NH,33,New Hampshire,43.1491,-71.4556
+NJ,34,New Jersey,40.4382,-74.4245
+NM,35,New Mexico,34.6078,-106.3322
+NY,36,New York,41.4718,-74.5908
+NC,37,North Carolina,35.5387,-79.675
+ND,38,North Dakota,47.3395,-99.445
+OH,39,Ohio,40.4386,-82.7969
+OK,40,Oklahoma,35.6069,-96.8542
+OR,41,Oregon,44.7535,-122.5883
+PA,42,Pennsylvania,40.4435,-76.9652
+RI,44,Rhode Island,41.7557,-71.4505
+SC,45,South Carolina,34.0225,-80.9965
+SD,46,South Dakota,43.9865,-98.9223
+TN,47,Tennessee,35.8212,-86.3325
+TX,48,Texas,30.9096,-97.3287
+UT,49,Utah,40.3858,-111.948
+VT,50,Vermont,44.102,-72.8242
+VA,51,Virginia,37.8502,-77.7656
+WA,53,Washington,47.3295,-121.6326
+WV,54,West Virginia,38.8233,-80.6713
+WI,55,Wisconsin,43.7237,-89.0314
+WY,56,Wyoming,42.6948,-106.9848
+PR,72,Puerto Rico,18.2829,-66.3489
