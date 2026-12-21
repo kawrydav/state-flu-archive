@@ -7,6 +7,7 @@ import json
 import sys
 import time
 import tomllib
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -74,7 +75,59 @@ def nasa_power_points(source):
     return [["location", "date"] + params] + rows, None
 
 
-READERS = {"arcgis_table": arcgis_table, "nasa_power_points": nasa_power_points}
+class _KeepRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args):
+        return None
+
+
+def get_text(url, hops=3):
+    """Download text, following redirects by hand. Some portals redirect to signed Amazon S3 links written with ':443';
+    the signature only works if that default port is left out of the request, as curl and browsers do."""
+    for _ in range(hops):
+        request = urllib.request.Request(url, headers={"User-Agent": "state-flu-archive"})
+        try:
+            with urllib.request.build_opener(_KeepRedirect).open(request, timeout=120) as r:
+                return r.read().decode("utf-8-sig")
+        except urllib.error.HTTPError as e:
+            if e.code not in (301, 302, 303, 307, 308) or not e.headers.get("Location"):
+                raise
+            parts = urllib.parse.urlsplit(urllib.parse.urljoin(url, e.headers["Location"]))
+            host = parts.netloc.removesuffix(":443") if parts.scheme == "https" else parts.netloc
+            url = urllib.parse.urlunsplit(parts._replace(netloc=host))
+    raise OSError("too many redirects")
+
+
+def csv_file(source):
+    """A CSV file that is replaced in full on each update. Optionally keeps only rows for recent weeks (`date_column`,
+    `keep_weeks`), since older weeks rarely change and can be downloaded again at any time, and only rows where
+    `keep_column` equals `keep_value`."""
+    for i in range(4):
+        try:
+            text = get_text(source["url"])
+            break
+        except OSError:
+            if i == 3:
+                raise
+            time.sleep(5 * 2 ** i)
+    rows = list(csv.reader(io.StringIO(text)))
+    if len(rows) < 2 or len(rows[0]) < 2:
+        raise ValueError(f"not a table: {text[:100]!r}")
+    if "keep_column" in source:
+        k = rows[0].index(source["keep_column"])
+        rows = rows[:1] + [r for r in rows[1:] if r[k] == source["keep_value"]]
+    if "date_column" in source:
+        k = rows[0].index(source["date_column"])
+        newest = max(r[k] for r in rows[1:] if r[k])
+        since = (datetime.fromisoformat(newest) - timedelta(weeks=source["keep_weeks"])).date().isoformat()
+        rows = rows[:1] + [r for r in rows[1:] if r[k] > since]
+    updated = None
+    if "ckan_resource" in source:   # the portal's record of when the file was last replaced
+        info = get_json(source["ckan_resource"])
+        updated = datetime.fromisoformat(info["result"]["last_modified"]).replace(tzinfo=timezone.utc)
+    return rows, updated
+
+
+READERS = {"arcgis_table": arcgis_table, "nasa_power_points": nasa_power_points, "csv_file": csv_file}
 
 
 def save(folder, check=False):

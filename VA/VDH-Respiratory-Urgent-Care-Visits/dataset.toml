@@ -1,0 +1,7 @@
+type = "csv_file"
+url = "https://data.virginia.gov/dataset/c03a69e8-be1c-4fc1-bf83-36f7e136525c/resource/4f94deaa-a8fb-431c-bd73-e5705418f81a/download/t_resp_weekly_fips_zeropadded_allvisits.csv"
+ckan_resource = "https://data.virginia.gov/api/3/action/resource_show?id=4f94deaa-a8fb-431c-bd73-e5705418f81a"
+date_column = "Week Ending Date"
+keep_column = "Facility Type"
+keep_value = "Urgent Care"   # emergency department rows are left out
+keep_weeks = 16   # older weeks rarely change and can be downloaded again at any time

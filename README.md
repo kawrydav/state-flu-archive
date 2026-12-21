@@ -13,6 +13,7 @@ It is a companion to [flusight-locale-models](https://github.com/kawrydav/flusig
 | State | Dataset | Why it's saved |
 |---|---|---|
 | AR | [ADH Health Data - Influenza](AR/ADH-Health-Data-Influenza/) | Includes a partial count for the current week, which is later overwritten |
+| VA | [VDH Respiratory Urgent Care Visits](VA/VDH-Respiratory-Urgent-Care-Visits/) | Flu visits to urgent care, which CDC's ER data leaves out; the file is replaced weekly |
 | US (all states) | [NASA POWER weather](US/NASA-POWER-weather/) | NASA replaces its first estimates of recent days with final values later |
 
 A dataset is only added if its past versions can't be found elsewhere.
@@ -34,7 +35,7 @@ GitHub runs `fetch.py` several times a day (see `.github/workflows/fetch.yml`). 
 1. Create `STATE/DATASET/` with a `README.md` and a `dataset.toml` (copy an existing one).
 2. Run `python fetch.py` (Python 3.11 or newer, nothing to install).
 
-`fetch.py` can read ArcGIS tables and NASA POWER weather points so far. Other kinds of source need a small function added to it.
+`fetch.py` can read ArcGIS tables, CSV files and NASA POWER weather points so far. Other kinds of source need a small function added to it.
 
 ## Disclaimer
 
