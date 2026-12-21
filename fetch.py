@@ -117,9 +117,11 @@ def csv_file(source):
         rows = rows[:1] + [r for r in rows[1:] if r[k] == source["keep_value"]]
     if "date_column" in source:
         k = rows[0].index(source["date_column"])
-        newest = max(r[k] for r in rows[1:] if r[k])
-        since = (datetime.fromisoformat(newest) - timedelta(weeks=source["keep_weeks"])).date().isoformat()
-        rows = rows[:1] + [r for r in rows[1:] if r[k] > since]
+        fmt = source.get("date_format", "%Y-%m-%d")
+        day = lambda r: datetime.strptime(r[k].split(" ")[0], fmt) if r[k] else None
+        newest = max(day(r) for r in rows[1:] if r[k])
+        since = newest - timedelta(weeks=source["keep_weeks"])
+        rows = rows[:1] + [r for r in rows[1:] if r[k] and day(r) > since]
     updated = None
     if "ckan_resource" in source:   # the portal's record of when the file was last replaced
         info = get_json(source["ckan_resource"])

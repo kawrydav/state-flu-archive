@@ -1,0 +1,6 @@
+type = "csv_file"
+url = "https://data.chhs.ca.gov/dataset/6724b36f-b89e-4fa7-9cbb-290526894511/resource/00a147ba-0410-4699-9e34-fd18bbb7017d/download/rv-dashboard.csv"
+ckan_resource = "https://data.chhs.ca.gov/api/3/action/resource_show?id=00a147ba-0410-4699-9e34-fd18bbb7017d"
+date_column = "WEEKENDING"
+date_format = "%m/%d/%Y"
+keep_weeks = 16   # older weeks rarely change and can be downloaded again at any time

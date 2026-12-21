@@ -13,6 +13,7 @@ It is a companion to [flusight-locale-models](https://github.com/kawrydav/flusig
 | State | Dataset | Why it's saved |
 |---|---|---|
 | AR | [ADH Health Data - Influenza](AR/ADH-Health-Data-Influenza/) | Includes a partial count for the current week, which is later overwritten |
+| CA | [CDPH Respiratory Virus Dashboard](CA/CDPH-Respiratory-Virus-Dashboard/) | Flu test positivity, ER visits and admissions by region and age; the file is replaced weekly |
 | VA | [VDH Respiratory Urgent Care Visits](VA/VDH-Respiratory-Urgent-Care-Visits/) | Flu visits to urgent care, which CDC's ER data leaves out; the file is replaced weekly |
 | US (all states) | [NASA POWER weather](US/NASA-POWER-weather/) | NASA replaces its first estimates of recent days with final values later |
 
