@@ -1,0 +1,3 @@
+type = "arcgis_table"
+url = "https://services5.arcgis.com/vlhGQkz6fSnofVMD/arcgis/rest/services/Influenza_Date_Table/FeatureServer/0"
+order_by = "week"

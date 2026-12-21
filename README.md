@@ -1,0 +1,37 @@
+# State flu archive
+
+Saved copies of flu data that US states publish and then overwrite.
+
+This supports the [CDC FluSight forecasting challenge](https://github.com/cdcepi/FluSight-forecast-hub), where teams predict weekly flu
+hospital admissions for each state. To test fairly whether a data source helps, you need to know what it said *at the time*,
+not only its corrected values. Many state websites show only the latest version, so this repo keeps the earlier ones.
+
+It is a companion to [flusight-locale-models](https://github.com/kawrydav/flusight-locale-models), but anyone is welcome to use it.
+
+## What's here
+
+| State | Dataset | Why it's saved |
+|---|---|---|
+| AR | [ADH Health Data - Influenza](AR/ADH-Health-Data-Influenza/) | Includes a partial count for the current week, which is later overwritten |
+
+A dataset is only added if its past versions can't be found elsewhere.
+
+## How it's organized
+
+    STATE/DATASET/README.md       where the data comes from and what we understand about it
+    STATE/DATASET/dataset.toml    the address to fetch
+    STATE/DATASET/log.csv         one line per saved copy: when we fetched it, and when the source says it was updated
+    STATE/DATASET/snapshots/      the saved copies, named by the time we fetched them (UTC)
+
+GitHub runs `fetch.py` several times a day (see `.github/workflows/fetch.yml`). A copy is saved only when the data has changed.
+
+## Adding a dataset
+
+1. Create `STATE/DATASET/` with a `README.md` and a `dataset.toml` (copy an existing one).
+2. Run `python fetch.py` (Python 3.11 or newer, nothing to install).
+
+`fetch.py` can read ArcGIS tables so far. Other kinds of source need a small function added to it.
+
+## Disclaimer
+
+The data belongs to the agencies that publish it. This is an unofficial copy, not affiliated with or endorsed by them or the CDC.

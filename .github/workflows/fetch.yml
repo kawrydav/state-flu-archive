@@ -1,0 +1,49 @@
+name: Fetch state data
+
+on:
+  schedule:   # UTC. In winter: 9:17 AM, 1:47 PM and 9:17 PM Eastern
+    - cron: "17 14 * * *"
+    - cron: "47 18 * * *"
+    - cron: "17 2 * * *"
+  workflow_dispatch:   # the "Run workflow" button
+  push:                # every change: check that fetching and saving would work, without saving
+    branches: [main]
+    paths: ["fetch.py", "**/dataset.toml", ".github/workflows/fetch.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-${{ github.event_name == 'push' }}
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Check only
+        if: github.event_name == 'push'
+        run: |
+          python fetch.py --check
+          git push origin HEAD:refs/heads/write-test
+          git push origin --delete write-test
+
+      - name: Fetch
+        if: github.event_name != 'push'
+        run: python fetch.py
+
+      - name: Save what changed
+        if: always() && github.event_name != 'push'
+        run: |
+          git add .
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "New data fetched $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git pull --rebase origin main
+          git push origin HEAD:main
