@@ -1,0 +1,657 @@
+Report Date,Week Ending Date,Health Region,Health District,Facility Type,County FIPS,Year,Week,Percent of ED Visits Covid,Percent of ED Visits Influenza,Percent of ED Visits RSV,Percent of ED Visits Combined,Diagnosed Covid Count,Diagnosed Influenza Count,Diagnosed RSV Count,Combined Respiratory Viruses Count
+Dec 22 2026  9:00AM,2026-10-10,Central Region,Central Region,Urgent Care,,2026,40,1.4,1.1,0.0,2.5,110,84,0,194
+Dec 22 2026  9:00AM,2026-10-31,Central Region,Central Region,Urgent Care,,2026,43,1.8,2.7,0.0,4.5,143,212,0,353
+Dec 22 2026  9:00AM,2026-12-19,Central Region,Central Region,Urgent Care,,2026,50,4.4,8.0,0.0,12.4,382,694,*,1072
+Dec 22 2026  9:00AM,2026-10-03,Central Region,Central Region,Urgent Care,,2026,39,1.4,1.0,0.0,2.4,104,76,0,180
+Dec 22 2026  9:00AM,2026-10-17,Central Region,Central Region,Urgent Care,,2026,41,1.2,1.5,0.0,2.6,95,117,0,210
+Dec 22 2026  9:00AM,2026-12-12,Central Region,Central Region,Urgent Care,,2026,49,3.7,6.9,0.0,10.6,330,611,*,935
+Dec 22 2026  9:00AM,2026-11-07,Central Region,Chesterfield,Urgent Care,,2026,44,1.6,2.6,0.0,4.2,38,63,0,101
+Dec 22 2026  9:00AM,2026-09-05,Central Region,Piedmont,Urgent Care,,2026,35,0.0,1.5,0.0,1.5,0,*,0,*
+Dec 22 2026  9:00AM,2026-09-19,Central Region,Crater,Urgent Care,,2026,37,1.3,0.5,0.0,1.8,10,*,0,14
+Dec 22 2026  9:00AM,2026-10-31,Central Region,Chesterfield,Urgent Care,,2026,43,1.7,2.4,0.0,4.1,39,55,0,94
+Dec 22 2026  9:00AM,2026-10-17,Central Region,Chickahominy,Urgent Care,,2026,41,1.2,1.7,0.0,3.0,10,14,0,24
+Dec 22 2026  9:00AM,2026-09-12,Central Region,Richmond,Urgent Care,,2026,36,1.4,0.4,0.0,1.8,18,5,0,23
+Dec 22 2026  9:00AM,2026-11-14,Central Region,Crater,Urgent Care,,2026,45,1.4,5.9,0.0,7.3,11,48,0,59
+Dec 22 2026  9:00AM,2026-11-21,Central Region,Crater,Urgent Care,,2026,46,2.0,6.5,0.0,8.5,17,54,0,71
+Dec 22 2026  9:00AM,2026-10-17,Central Region,Richmond,Urgent Care,,2026,41,1.1,1.7,0.0,2.8,15,22,0,37
+Dec 22 2026  9:00AM,2026-11-21,Central Region,Richmond,Urgent Care,,2026,46,2.4,4.4,0.0,6.8,30,56,0,86
+Dec 22 2026  9:00AM,2026-12-05,Central Region,Richmond,Urgent Care,,2026,48,2.0,5.6,0.0,7.6,30,82,0,111
+Dec 22 2026  9:00AM,2026-12-19,Central Region,Richmond,Urgent Care,,2026,50,3.4,6.2,0.0,9.6,46,83,0,129
+Dec 22 2026  9:00AM,2026-10-10,Central Region,Piedmont,Urgent Care,,2026,40,1.5,0.8,0.0,2.3,*,*,0,*
+Dec 22 2026  9:00AM,2026-09-12,Central Region,Chickahominy,Urgent Care,,2026,36,1.8,0.3,0.0,2.1,12,*,0,14
+Dec 22 2026  9:00AM,2026-09-05,Central Region,Chickahominy,Urgent Care,,2026,35,0.6,0.2,0.0,0.8,*,*,0,5
+Dec 22 2026  9:00AM,2026-09-26,Central Region,Central Region,Urgent Care,,2026,38,1.5,0.9,0.0,2.4,108,67,0,175
+Dec 22 2026  9:00AM,2026-09-26,Central Region,Henrico,Urgent Care,,2026,38,1.7,1.0,0.0,2.7,33,20,0,53
+Dec 22 2026  9:00AM,2026-10-24,Central Region,Henrico,Urgent Care,,2026,42,1.1,2.0,0.0,3.1,24,42,0,66
+Dec 22 2026  9:00AM,2026-11-28,Central Region,Chesterfield,Urgent Care,,2026,47,3.0,7.4,0.0,10.4,70,171,0,241
+Dec 22 2026  9:00AM,2026-12-12,Central Region,Chesterfield,Urgent Care,,2026,49,3.1,7.2,0.0,10.3,78,179,0,257
+Dec 22 2026  9:00AM,2026-10-03,Central Region,Chickahominy,Urgent Care,,2026,39,1.3,0.7,0.0,2.0,10,5,0,15
+Dec 22 2026  9:00AM,2026-09-19,Central Region,Piedmont,Urgent Care,,2026,37,2.4,1.6,0.0,3.9,*,*,0,5
+Dec 22 2026  9:00AM,2026-11-07,Central Region,Piedmont,Urgent Care,,2026,44,0.8,3.1,0.0,3.8,*,*,0,5
+Dec 22 2026  9:00AM,2026-09-19,Eastern Region,Chesapeake,Urgent Care,,2026,37,1.2,0.4,0.0,1.5,25,8,0,32
+Dec 22 2026  9:00AM,2026-10-03,Eastern Region,Chesapeake,Urgent Care,,2026,39,1.2,1.0,0.0,2.2,24,21,0,45
+Dec 22 2026  9:00AM,2026-12-12,Eastern Region,Chesapeake,Urgent Care,,2026,49,1.9,9.3,0.0,11.2,45,220,0,264
+Dec 22 2026  9:00AM,2026-12-19,Eastern Region,Chesapeake,Urgent Care,,2026,50,2.4,8.1,0.1,10.6,58,192,*,252
+Dec 22 2026  9:00AM,2026-10-31,Central Region,Piedmont,Urgent Care,,2026,43,0.6,0.0,0.0,0.6,*,0,0,*
+Dec 22 2026  9:00AM,2026-12-05,Central Region,Piedmont,Urgent Care,,2026,48,4.8,4.8,0.0,9.5,8,8,0,16
+Dec 22 2026  9:00AM,2026-11-14,Eastern Region,Hampton,Urgent Care,,2026,45,0.8,2.5,0.0,3.3,12,36,0,48
+Dec 22 2026  9:00AM,2026-09-05,Central Region,Richmond,Urgent Care,,2026,35,1.7,0.1,0.0,1.8,20,*,0,21
+Dec 22 2026  9:00AM,2026-12-12,Central Region,Richmond,Urgent Care,,2026,49,2.5,6.1,0.0,8.5,36,88,0,124
+Dec 22 2026  9:00AM,2026-10-31,Central Region,Southside,Urgent Care,,2026,43,4.2,2.7,0.0,6.8,23,15,0,37
+Dec 22 2026  9:00AM,2026-11-28,Central Region,Southside,Urgent Care,,2026,47,6.3,7.7,0.0,14.1,31,38,0,69
+Dec 22 2026  9:00AM,2026-10-03,Central Region,Henrico,Urgent Care,,2026,39,1.6,1.1,0.0,2.7,32,21,0,53
+Dec 22 2026  9:00AM,2026-11-28,Central Region,Henrico,Urgent Care,,2026,47,3.0,8.1,0.0,11.0,64,175,0,236
+Dec 22 2026  9:00AM,2026-12-12,Central Region,Henrico,Urgent Care,,2026,49,3.6,7.8,0.0,11.3,86,184,0,267
+Dec 22 2026  9:00AM,2026-10-03,Central Region,Piedmont,Urgent Care,,2026,39,0.8,1.7,0.0,2.5,*,*,0,*
+Dec 22 2026  9:00AM,2026-11-07,Eastern Region,Eastern Region,Urgent Care,,2026,44,1.1,2.6,0.0,3.7,186,413,*,594
+Dec 22 2026  9:00AM,2026-11-28,Eastern Region,Eastern Region,Urgent Care,,2026,47,1.8,6.8,0.0,8.4,260,985,*,1229
+Dec 22 2026  9:00AM,2026-12-12,Central Region,Piedmont,Urgent Care,,2026,49,4.4,9.4,0.0,13.8,7,15,0,22
+Dec 22 2026  9:00AM,2026-10-03,Eastern Region,Eastern Region,Urgent Care,,2026,39,1.2,1.0,0.0,2.2,178,157,*,331
+Dec 22 2026  9:00AM,2026-10-31,Eastern Region,Eastern Region,Urgent Care,,2026,43,1.2,2.1,0.0,3.2,182,322,*,496
+Dec 22 2026  9:00AM,2026-11-14,Eastern Region,Eastern Region,Urgent Care,,2026,45,1.2,2.5,0.0,3.7,204,419,*,613
+Dec 22 2026  9:00AM,2026-10-03,Eastern Region,Peninsula,Urgent Care,,2026,39,0.6,0.5,0.0,1.0,19,15,0,32
+Dec 22 2026  9:00AM,2026-11-07,Central Region,Southside,Urgent Care,,2026,44,6.6,2.0,0.0,8.6,39,12,0,51
+Dec 22 2026  9:00AM,2026-12-12,Central Region,Southside,Urgent Care,,2026,49,9.3,5.6,0.1,14.5,68,41,*,106
+Dec 22 2026  9:00AM,2026-09-12,Central Region,Piedmont,Urgent Care,,2026,36,1.6,0.0,0.0,1.6,*,0,0,*
+Dec 22 2026  9:00AM,2026-09-26,Central Region,Piedmont,Urgent Care,,2026,38,0.0,0.8,0.0,0.8,0,*,0,*
+Dec 22 2026  9:00AM,2026-11-14,Central Region,Piedmont,Urgent Care,,2026,45,1.9,1.9,0.0,3.9,*,*,0,6
+Dec 22 2026  9:00AM,2026-11-28,Central Region,Piedmont,Urgent Care,,2026,47,7.1,8.3,0.0,14.8,12,14,0,25
+Dec 22 2026  9:00AM,2026-09-12,Central Region,Crater,Urgent Care,,2026,36,2.7,0.6,0.0,3.3,19,*,0,23
+Dec 22 2026  9:00AM,2026-10-31,Central Region,Crater,Urgent Care,,2026,43,2.5,3.1,0.0,5.6,19,23,0,42
+Dec 22 2026  9:00AM,2026-11-07,Central Region,Crater,Urgent Care,,2026,44,1.2,5.2,0.0,6.4,9,41,0,50
+Dec 22 2026  9:00AM,2026-10-17,Eastern Region,Eastern Shore,Urgent Care,,2026,41,4.5,4.5,0.0,9.1,*,*,0,*
+Dec 22 2026  9:00AM,2026-10-03,Eastern Region,Norfolk,Urgent Care,,2026,39,1.6,1.5,0.0,3.1,27,26,0,52
+Dec 22 2026  9:00AM,2026-10-10,Eastern Region,Norfolk,Urgent Care,,2026,40,1.4,1.9,0.0,3.1,22,30,0,49
+Dec 22 2026  9:00AM,2026-10-03,Central Region,Richmond,Urgent Care,,2026,39,1.3,1.0,0.0,2.4,18,14,0,32
+Dec 22 2026  9:00AM,2026-10-10,Eastern Region,Three Rivers,Urgent Care,,2026,40,0.7,1.1,0.0,1.9,8,13,0,21
+Dec 22 2026  9:00AM,2026-10-17,Eastern Region,Three Rivers,Urgent Care,,2026,41,0.4,2.2,0.2,2.9,5,25,*,32
+Dec 22 2026  9:00AM,2026-11-14,Eastern Region,Three Rivers,Urgent Care,,2026,45,0.9,2.2,0.1,3.1,11,28,*,39
+Dec 22 2026  9:00AM,2026-11-21,Eastern Region,Three Rivers,Urgent Care,,2026,46,0.9,3.0,0.1,3.7,11,37,*,46
+Dec 22 2026  9:00AM,2026-12-19,Eastern Region,Three Rivers,Urgent Care,,2026,50,2.5,3.6,0.1,6.1,33,48,*,81
+Dec 22 2026  9:00AM,2026-10-17,Eastern Region,Norfolk,Urgent Care,,2026,41,1.2,1.8,0.0,3.0,20,30,0,50
+Dec 22 2026  9:00AM,2026-10-31,Eastern Region,Norfolk,Urgent Care,,2026,43,1.4,2.4,0.0,3.8,23,39,0,61
+Dec 22 2026  9:00AM,2026-11-21,Eastern Region,Norfolk,Urgent Care,,2026,46,1.8,4.8,0.0,6.5,32,87,0,118
+Dec 22 2026  9:00AM,2026-09-12,Eastern Region,Norfolk,Urgent Care,,2026,36,1.5,0.9,0.0,2.4,25,14,0,39
+Dec 22 2026  9:00AM,2026-09-26,Eastern Region,Norfolk,Urgent Care,,2026,38,1.7,1.5,0.0,2.9,26,23,0,45
+Dec 22 2026  9:00AM,2026-10-31,Northern Region,Alexandria,Urgent Care,,2026,43,0.9,1.3,0.0,2.2,*,*,0,5
+Dec 22 2026  9:00AM,2026-12-05,Northern Region,Alexandria,Urgent Care,,2026,48,2.3,5.3,0.0,7.7,7,16,0,23
+Dec 22 2026  9:00AM,2026-12-12,Eastern Region,Eastern Region,Urgent Care,,2026,49,2.2,6.0,0.0,8.2,385,1035,*,1397
+Dec 22 2026  9:00AM,2026-12-19,Eastern Region,Eastern Region,Urgent Care,,2026,50,2.5,6.3,0.0,8.7,442,1117,7,1544
+Dec 22 2026  9:00AM,2026-09-12,Eastern Region,Chesapeake,Urgent Care,,2026,36,1.6,0.5,0.0,2.0,31,9,0,40
+Dec 22 2026  9:00AM,2026-10-10,Eastern Region,Chesapeake,Urgent Care,,2026,40,0.8,1.3,0.0,2.1,17,27,0,44
+Dec 22 2026  9:00AM,2026-11-28,Eastern Region,Norfolk,Urgent Care,,2026,47,2.7,8.0,0.0,10.6,41,120,0,160
+Dec 22 2026  9:00AM,2026-09-19,Eastern Region,Eastern Shore,Urgent Care,,2026,37,0.0,0.0,0.0,0.0,0,0,0,0
+Dec 22 2026  9:00AM,2026-10-24,Central Region,Southside,Urgent Care,,2026,42,3.3,4.6,0.0,7.9,18,25,0,43
+Dec 22 2026  9:00AM,2026-09-19,Eastern Region,Portsmouth,Urgent Care,,2026,37,2.0,1.1,0.0,3.2,14,8,0,22
+Dec 22 2026  9:00AM,2026-12-05,Eastern Region,Portsmouth,Urgent Care,,2026,48,2.3,6.6,0.0,8.8,18,52,0,69
+Dec 22 2026  9:00AM,2026-10-10,Eastern Region,Eastern Shore,Urgent Care,,2026,40,0.0,0.0,0.0,0.0,0,0,0,0
+Dec 22 2026  9:00AM,2026-11-21,Eastern Region,Eastern Shore,Urgent Care,,2026,46,0.0,5.9,0.0,5.9,0,*,0,*
+Dec 22 2026  9:00AM,2026-12-19,Eastern Region,Eastern Shore,Urgent Care,,2026,50,11.8,0.0,0.0,11.8,*,0,0,*
+Dec 22 2026  9:00AM,2026-10-24,Eastern Region,Chesapeake,Urgent Care,,2026,42,0.7,1.9,0.0,2.7,15,39,0,54
+Dec 22 2026  9:00AM,2026-09-05,Eastern Region,Peninsula,Urgent Care,,2026,35,0.7,0.2,0.0,0.8,21,5,0,26
+Dec 22 2026  9:00AM,2026-12-12,Eastern Region,Peninsula,Urgent Care,,2026,49,1.1,4.4,0.0,5.4,40,163,*,202
+Dec 22 2026  9:00AM,2026-10-24,Central Region,Piedmont,Urgent Care,,2026,42,1.5,2.3,0.0,3.1,*,*,0,*
+Dec 22 2026  9:00AM,2026-09-19,Eastern Region,Peninsula,Urgent Care,,2026,37,0.8,0.3,0.0,1.2,29,11,0,40
+Dec 22 2026  9:00AM,2026-10-31,Eastern Region,Peninsula,Urgent Care,,2026,43,0.8,2.2,0.0,2.9,26,73,0,99
+Dec 22 2026  9:00AM,2026-12-19,Eastern Region,Peninsula,Urgent Care,,2026,50,1.4,5.1,0.0,6.4,53,193,0,241
+Dec 22 2026  9:00AM,2026-10-17,Eastern Region,Virginia Beach,Urgent Care,,2026,41,1.0,1.5,0.0,2.5,43,65,0,107
+Dec 22 2026  9:00AM,2026-11-07,Eastern Region,Virginia Beach,Urgent Care,,2026,44,1.3,2.8,0.0,4.0,59,126,0,181
+Dec 22 2026  9:00AM,2026-12-05,Eastern Region,Virginia Beach,Urgent Care,,2026,48,2.5,6.1,0.0,8.5,122,295,*,412
+Dec 22 2026  9:00AM,2026-12-19,Eastern Region,Virginia Beach,Urgent Care,,2026,50,3.1,7.7,0.0,10.6,152,381,*,524
+Dec 22 2026  9:00AM,2026-11-14,Central Region,Southside,Urgent Care,,2026,45,2.5,4.8,0.0,7.2,13,25,0,37
+Dec 22 2026  9:00AM,2026-12-05,Northern Region,Northern Region,Urgent Care,,2026,48,2.9,6.9,0.0,9.7,355,834,*,1182
+Dec 22 2026  9:00AM,2026-12-12,Northern Region,Northern Region,Urgent Care,,2026,49,3.1,6.3,0.1,9.4,362,743,8,1104
+Dec 22 2026  9:00AM,2026-10-24,Northern Region,Alexandria,Urgent Care,,2026,42,2.5,2.9,0.0,5.5,6,7,0,13
+Dec 22 2026  9:00AM,2026-09-26,Eastern Region,Peninsula,Urgent Care,,2026,38,0.9,0.6,0.0,1.5,29,19,0,47
+Dec 22 2026  9:00AM,2026-11-07,Eastern Region,Peninsula,Urgent Care,,2026,44,1.1,2.2,0.0,3.3,38,76,0,114
+Dec 22 2026  9:00AM,2026-10-24,Eastern Region,Eastern Shore,Urgent Care,,2026,42,6.3,0.0,0.0,6.3,*,0,0,*
+Dec 22 2026  9:00AM,2026-11-07,Eastern Region,Eastern Shore,Urgent Care,,2026,44,0.0,0.0,0.0,0.0,0,0,0,0
+Dec 22 2026  9:00AM,2026-10-24,Northern Region,Loudoun,Urgent Care,,2026,42,1.5,3.0,0.0,4.5,32,63,0,94
+Dec 22 2026  9:00AM,2026-12-12,Northern Region,Alexandria,Urgent Care,,2026,49,1.9,4.4,0.0,6.2,6,14,0,20
+Dec 22 2026  9:00AM,2026-12-12,Northern Region,Arlington,Urgent Care,,2026,49,1.8,3.9,0.0,5.7,7,15,0,22
+Dec 22 2026  9:00AM,2026-11-28,Northern Region,Loudoun,Urgent Care,,2026,47,2.7,6.9,0.2,9.8,64,161,*,228
+Dec 22 2026  9:00AM,2026-09-19,Eastern Region,Western Tidewater,Urgent Care,,2026,37,1.8,1.0,0.0,2.8,18,10,0,28
+Dec 22 2026  9:00AM,2026-10-03,Eastern Region,Western Tidewater,Urgent Care,,2026,39,1.4,1.8,0.0,3.1,14,18,0,31
+Dec 22 2026  9:00AM,2026-09-26,Northern Region,Northern Region,Urgent Care,,2026,38,2.0,1.0,0.1,3.0,189,96,8,289
+Dec 22 2026  9:00AM,2026-11-21,Northern Region,Loudoun,Urgent Care,,2026,46,2.1,3.6,0.0,5.7,47,82,*,130
+Dec 22 2026  9:00AM,2026-09-12,Eastern Region,Eastern Region,Urgent Care,,2026,36,1.4,0.5,0.0,1.9,216,70,*,286
+Dec 22 2026  9:00AM,2026-10-24,Eastern Region,Eastern Region,Urgent Care,,2026,42,1.1,1.7,0.0,2.7,170,261,0,418
+Dec 22 2026  9:00AM,2026-10-24,Northwest Region,Blue Ridge,Urgent Care,,2026,42,1.1,2.7,0.0,3.8,5,12,0,17
+Dec 22 2026  9:00AM,2026-10-31,Northwest Region,Blue Ridge,Urgent Care,,2026,43,2.5,3.4,0.0,5.9,11,15,0,26
+Dec 22 2026  9:00AM,2026-09-05,Eastern Region,Portsmouth,Urgent Care,,2026,35,1.5,0.4,0.0,1.9,10,*,0,13
+Dec 22 2026  9:00AM,2026-09-19,Northern Region,Northern Region,Urgent Care,,2026,37,2.1,0.8,0.0,2.9,212,80,5,294
+Dec 22 2026  9:00AM,2026-11-14,Northern Region,Prince William,Urgent Care,,2026,45,1.7,3.5,0.2,5.3,40,84,*,128
+Dec 22 2026  9:00AM,2026-10-03,Eastern Region,Eastern Shore,Urgent Care,,2026,39,0.0,5.6,0.0,5.6,0,*,0,*
+Dec 22 2026  9:00AM,2026-11-28,Eastern Region,Eastern Shore,Urgent Care,,2026,47,0.0,0.0,0.0,0.0,0,0,0,0
+Dec 22 2026  9:00AM,2026-12-05,Eastern Region,Eastern Shore,Urgent Care,,2026,48,4.5,4.5,0.0,9.1,*,*,0,*
+Dec 22 2026  9:00AM,2026-09-19,Northern Region,Loudoun,Urgent Care,,2026,37,2.0,0.7,0.1,2.7,41,14,*,56
+Dec 22 2026  9:00AM,2026-10-24,Eastern Region,Virginia Beach,Urgent Care,,2026,42,1.3,1.8,0.0,3.0,58,82,0,135
+Dec 22 2026  9:00AM,2026-09-26,Northwest Region,Central Shenandoah,Urgent Care,,2026,38,0.7,0.9,0.0,1.6,12,14,0,26
+Dec 22 2026  9:00AM,2026-10-17,Northwest Region,Central Shenandoah,Urgent Care,,2026,41,1.1,1.3,0.0,2.3,19,22,0,39
+Dec 22 2026  9:00AM,2026-11-28,Northwest Region,Central Shenandoah,Urgent Care,,2026,47,3.3,8.0,0.0,10.8,54,132,0,179
+Dec 22 2026  9:00AM,2026-10-17,Northern Region,Alexandria,Urgent Care,,2026,41,1.2,2.9,0.0,4.1,*,7,0,10
+Dec 22 2026  9:00AM,2026-11-21,Northern Region,Alexandria,Urgent Care,,2026,46,2.3,3.7,0.0,6.0,5,8,0,13
+Dec 22 2026  9:00AM,2026-09-05,Northwest Region,Blue Ridge,Urgent Care,,2026,35,0.6,0.0,0.0,0.6,*,0,0,*
+Dec 22 2026  9:00AM,2026-11-07,Northwest Region,Blue Ridge,Urgent Care,,2026,44,2.5,2.2,0.0,4.7,14,12,0,26
+Dec 22 2026  9:00AM,2026-11-14,Northwest Region,Blue Ridge,Urgent Care,,2026,45,2.2,3.0,0.0,5.2,11,15,0,26
+Dec 22 2026  9:00AM,2026-12-12,Northern Region,Fairfax,Urgent Care,,2026,49,3.2,6.6,0.1,9.8,189,392,*,579
+Dec 22 2026  9:00AM,2026-09-05,Northern Region,Northern Region,Urgent Care,,2026,35,2.2,0.5,0.0,2.7,206,46,*,253
+Dec 22 2026  9:00AM,2026-11-21,Northwest Region,Blue Ridge,Urgent Care,,2026,46,1.4,2.2,0.0,3.6,7,11,0,18
+Dec 22 2026  9:00AM,2026-12-12,Northwest Region,Blue Ridge,Urgent Care,,2026,49,1.7,5.6,0.0,7.4,9,29,0,38
+Dec 22 2026  9:00AM,2026-12-19,Northern Region,Northern Region,Urgent Care,,2026,50,3.4,7.7,0.1,11.1,422,947,7,1363
+Dec 22 2026  9:00AM,2026-11-14,Northwest Region,Rappahannock,Urgent Care,,2026,45,1.5,3.2,0.0,4.8,31,66,0,97
+Dec 22 2026  9:00AM,2026-09-19,Northwest Region,Rappahannock,Urgent Care,,2026,37,1.5,0.4,0.0,1.8,32,8,0,39
+Dec 22 2026  9:00AM,2026-10-17,Northwest Region,Rappahannock,Urgent Care,,2026,41,0.7,1.2,0.0,1.9,15,26,0,41
+Dec 22 2026  9:00AM,2026-11-14,Northwest Region,Central Shenandoah,Urgent Care,,2026,45,2.1,3.7,0.0,5.7,38,67,0,103
+Dec 22 2026  9:00AM,2026-11-21,Northwest Region,Central Shenandoah,Urgent Care,,2026,46,2.4,5.5,0.0,7.6,46,105,0,144
+Dec 22 2026  9:00AM,2026-12-19,Eastern Region,Western Tidewater,Urgent Care,,2026,50,3.5,6.6,0.2,9.9,41,78,*,118
+Dec 22 2026  9:00AM,2026-12-19,Northwest Region,Central Shenandoah,Urgent Care,,2026,50,4.3,6.3,0.0,10.4,82,121,0,201
+Dec 22 2026  9:00AM,2026-12-12,Northwest Region,Northwest Region,Urgent Care,,2026,49,3.0,6.3,0.0,9.1,206,428,*,620
+Dec 22 2026  9:00AM,2026-10-17,Out of State,Out of State,Urgent Care,,2026,41,1.0,1.4,0.0,2.4,17,23,0,40
+Dec 22 2026  9:00AM,2026-10-24,Out of State,Out of State,Urgent Care,,2026,42,0.9,1.6,0.0,2.5,17,30,0,46
+Dec 22 2026  9:00AM,2026-10-31,Out of State,Out of State,Urgent Care,,2026,43,1.8,3.2,0.0,4.9,31,54,0,83
+Dec 22 2026  9:00AM,2026-09-12,Northwest Region,Northwest Region,Urgent Care,,2026,36,1.4,0.8,0.0,2.2,84,51,*,133
+Dec 22 2026  9:00AM,2026-10-31,Northwest Region,Rappahannock,Urgent Care,,2026,43,0.9,2.3,0.0,3.1,19,49,0,67
+Dec 22 2026  9:00AM,2026-10-17,Northwest Region,Lord Fairfax,Urgent Care,,2026,41,1.6,2.3,0.0,3.8,26,39,0,63
+Dec 22 2026  9:00AM,2026-10-31,Northern Region,Northern Region,Urgent Care,,2026,43,1.7,3.8,0.0,5.5,170,391,*,559
+Dec 22 2026  9:00AM,2026-10-17,Northwest Region,Northwest Region,Urgent Care,,2026,41,1.1,1.6,0.0,2.6,65,100,0,161
+Dec 22 2026  9:00AM,2026-12-19,Northwest Region,Northwest Region,Urgent Care,,2026,50,3.7,7.2,0.0,10.8,261,512,0,767
+Dec 22 2026  9:00AM,2026-09-26,Out of State,Out of State,Urgent Care,,2026,38,1.1,1.1,0.1,2.3,20,19,*,40
+Dec 22 2026  9:00AM,2026-10-10,Out of State,Out of State,Urgent Care,,2026,40,1.7,2.1,0.0,3.6,28,35,0,61
+Dec 22 2026  9:00AM,2026-11-28,Out of State,Out of State,Urgent Care,,2026,47,1.6,6.7,0.0,8.3,33,142,*,176
+Dec 22 2026  9:00AM,2026-10-10,Northern Region,Prince William,Urgent Care,,2026,40,2.0,2.1,0.0,4.0,45,47,0,91
+Dec 22 2026  9:00AM,2026-12-05,Northwest Region,Rappahannock,Urgent Care,,2026,48,2.5,6.0,0.0,8.5,59,140,0,199
+Dec 22 2026  9:00AM,2026-12-12,Northern Region,Prince William,Urgent Care,,2026,49,3.0,6.5,0.1,9.5,78,170,*,248
+Dec 22 2026  9:00AM,2026-11-14,Southwest Region,Central Virginia,Urgent Care,,2026,45,1.6,2.0,0.0,3.7,*,5,0,9
+Dec 22 2026  9:00AM,2026-09-19,Northern Region,Fairfax,Urgent Care,,2026,37,2.3,0.9,0.0,3.1,114,43,*,156
+Dec 22 2026  9:00AM,2026-11-07,Northern Region,Fairfax,Urgent Care,,2026,44,1.5,4.2,0.1,5.8,85,233,*,319
+Dec 22 2026  9:00AM,2026-12-19,Northern Region,Fairfax,Urgent Care,,2026,50,3.7,8.0,0.0,11.6,231,502,*,728
+Dec 22 2026  9:00AM,2026-12-19,Northwest Region,Rappahannock,Urgent Care,,2026,50,3.4,8.6,0.0,12.0,88,223,0,311
+Dec 22 2026  9:00AM,2026-09-05,Southwest Region,Central Virginia,Urgent Care,,2026,35,0.4,1.7,0.0,2.1,*,*,0,5
+Dec 22 2026  9:00AM,2026-09-12,Southwest Region,Central Virginia,Urgent Care,,2026,36,0.5,0.0,0.0,0.5,*,0,0,*
+Dec 22 2026  9:00AM,2026-10-10,Southwest Region,Central Virginia,Urgent Care,,2026,40,1.8,3.1,0.0,4.9,*,7,0,11
+Dec 22 2026  9:00AM,2026-10-24,Southwest Region,Central Virginia,Urgent Care,,2026,42,2.0,3.1,0.0,5.1,*,6,0,10
+Dec 22 2026  9:00AM,2026-10-31,Southwest Region,Central Virginia,Urgent Care,,2026,43,3.2,1.6,0.0,4.8,6,*,0,9
+Dec 22 2026  9:00AM,2026-11-07,Southwest Region,Central Virginia,Urgent Care,,2026,44,3.0,1.3,0.0,3.8,7,*,0,9
+Dec 22 2026  9:00AM,2026-09-05,Out of State,Out of State,Urgent Care,,2026,35,1.7,0.5,0.0,2.2,28,9,0,37
+Dec 22 2026  9:00AM,2026-11-21,Out of State,Out of State,Urgent Care,,2026,46,1.7,4.1,0.1,5.8,29,71,*,100
+Dec 22 2026  9:00AM,2026-12-12,Out of State,Out of State,Urgent Care,,2026,49,2.5,4.8,0.0,7.3,43,82,0,125
+Dec 22 2026  9:00AM,2026-11-14,Northwest Region,Rappahannock Rapidan,Urgent Care,,2026,45,1.3,2.7,0.0,4.0,*,8,0,12
+Dec 22 2026  9:00AM,2026-09-12,Northwest Region,Lord Fairfax,Urgent Care,,2026,36,1.5,1.3,0.0,2.7,25,22,0,46
+Dec 22 2026  9:00AM,2026-10-03,Northwest Region,Rappahannock,Urgent Care,,2026,39,1.5,1.1,0.0,2.6,33,23,0,56
+Dec 22 2026  9:00AM,2026-10-24,Northwest Region,Rappahannock,Urgent Care,,2026,42,1.4,1.4,0.0,2.8,29,29,0,57
+Dec 22 2026  9:00AM,2026-09-12,Northwest Region,Rappahannock,Urgent Care,,2026,36,1.7,0.2,0.0,1.9,37,5,0,42
+Dec 22 2026  9:00AM,2026-11-07,Northwest Region,Rappahannock,Urgent Care,,2026,44,1.6,3.2,0.0,4.8,35,72,0,106
+Dec 22 2026  9:00AM,2026-11-21,Southwest Region,Alleghany,Urgent Care,,2026,46,4.1,5.7,0.0,9.7,51,71,0,120
+Dec 22 2026  9:00AM,2026-12-05,Out of State,Out of State,Urgent Care,,2026,48,2.6,5.2,0.0,7.7,48,96,0,141
+Dec 22 2026  9:00AM,2026-10-03,Southwest Region,Central Virginia,Urgent Care,,2026,39,0.5,2.4,0.0,2.9,*,5,0,6
+Dec 22 2026  9:00AM,2026-11-28,Southwest Region,Central Virginia,Urgent Care,,2026,47,4.3,6.9,0.0,11.3,10,16,0,26
+Dec 22 2026  9:00AM,2026-09-26,Northwest Region,Blue Ridge,Urgent Care,,2026,38,0.9,1.5,0.0,2.4,*,5,0,8
+Dec 22 2026  9:00AM,2026-09-12,Southwest Region,Cumberland Plateau,Urgent Care,,2026,36,0.0,0.8,0.0,0.8,0,*,0,*
+Dec 22 2026  9:00AM,2026-12-12,Southwest Region,Cumberland Plateau,Urgent Care,,2026,49,5.1,12.8,0.0,17.9,19,48,0,67
+Dec 22 2026  9:00AM,2026-12-05,Northwest Region,Central Shenandoah,Urgent Care,,2026,48,3.4,7.1,0.0,10.2,70,147,*,211
+Dec 22 2026  9:00AM,2026-10-17,Northwest Region,Rappahannock Rapidan,Urgent Care,,2026,41,0.3,2.1,0.0,2.4,*,6,0,7
+Dec 22 2026  9:00AM,2026-10-24,Northwest Region,Rappahannock Rapidan,Urgent Care,,2026,42,1.1,2.5,0.0,3.5,*,7,0,10
+Dec 22 2026  9:00AM,2026-12-19,Northwest Region,Rappahannock Rapidan,Urgent Care,,2026,50,2.1,5.1,0.0,7.2,7,17,0,24
+Dec 22 2026  9:00AM,2026-11-21,Southwest Region,Lenowisco,Urgent Care,,2026,46,2.5,4.2,0.0,6.8,12,20,0,32
+Dec 22 2026  9:00AM,2026-12-12,Southwest Region,Alleghany,Urgent Care,,2026,49,4.7,6.1,0.1,10.7,60,78,*,137
+Dec 22 2026  9:00AM,2026-12-12,Central Region,Crater,Urgent Care,,2026,49,3.3,6.5,0.0,9.8,26,52,0,78
+Dec 22 2026  9:00AM,2026-09-12,Central Region,Chesterfield,Urgent Care,,2026,36,2.0,0.4,0.0,2.4,46,9,0,55
+Dec 22 2026  9:00AM,2026-10-17,Central Region,Chesterfield,Urgent Care,,2026,41,1.0,1.2,0.0,2.1,23,27,0,50
+Dec 22 2026  9:00AM,2026-10-24,Southwest Region,Lenowisco,Urgent Care,,2026,42,1.4,0.7,0.0,2.2,6,*,0,9
+Dec 22 2026  9:00AM,2026-12-05,Southwest Region,Lenowisco,Urgent Care,,2026,48,8.6,2.2,0.0,10.6,39,10,0,48
+Dec 22 2026  9:00AM,2026-12-12,Southwest Region,Lenowisco,Urgent Care,,2026,49,5.6,4.5,0.0,9.9,24,19,0,42
+Dec 22 2026  9:00AM,2026-11-14,Southwest Region,Lenowisco,Urgent Care,,2026,45,3.4,1.8,0.2,5.4,15,8,*,24
+Dec 22 2026  9:00AM,2026-10-03,Southwest Region,Mount Rogers,Urgent Care,,2026,39,0.1,0.7,0.0,0.9,*,5,0,6
+Dec 22 2026  9:00AM,2026-10-17,Southwest Region,Mount Rogers,Urgent Care,,2026,41,0.5,0.9,0.0,1.5,*,7,0,11
+Dec 22 2026  9:00AM,2026-10-31,Southwest Region,Mount Rogers,Urgent Care,,2026,43,0.7,0.6,0.0,1.3,5,*,0,9
+Dec 22 2026  9:00AM,2026-12-05,Southwest Region,Mount Rogers,Urgent Care,,2026,48,4.5,2.4,0.0,6.6,43,23,0,64
+Dec 22 2026  9:00AM,2026-10-10,Southwest Region,New River,Urgent Care,,2026,40,0.8,0.2,0.0,0.9,5,*,0,6
+Dec 22 2026  9:00AM,2026-10-31,Southwest Region,New River,Urgent Care,,2026,43,2.1,2.9,0.0,5.0,15,21,0,36
+Dec 22 2026  9:00AM,2026-09-26,Central Region,Southside,Urgent Care,,2026,38,1.1,2.0,0.0,3.1,5,9,0,14
+Dec 22 2026  9:00AM,2026-11-07,Southwest Region,New River,Urgent Care,,2026,44,3.0,6.3,0.0,9.0,22,47,0,67
+Dec 22 2026  9:00AM,2026-11-14,Southwest Region,New River,Urgent Care,,2026,45,1.4,5.9,0.0,7.2,11,48,0,58
+Dec 22 2026  9:00AM,2026-10-03,Central Region,Southside,Urgent Care,,2026,39,2.5,2.1,0.0,4.7,12,10,0,22
+Dec 22 2026  9:00AM,2026-11-21,Central Region,Southside,Urgent Care,,2026,46,2.9,6.2,0.0,8.9,17,37,0,53
+Dec 22 2026  9:00AM,2026-11-28,Southwest Region,New River,Urgent Care,,2026,47,5.6,9.8,0.0,15.3,43,76,0,118
+Dec 22 2026  9:00AM,2026-11-07,Southwest Region,Pittsylvania-Danville,Urgent Care,,2026,44,4.8,4.8,0.0,9.5,*,*,0,*
+Dec 22 2026  9:00AM,2026-12-12,Southwest Region,Mount Rogers,Urgent Care,,2026,49,5.3,2.2,0.0,7.4,49,20,0,69
+Dec 22 2026  9:00AM,2026-09-05,Southwest Region,Lenowisco,Urgent Care,,2026,35,1.3,0.0,0.0,1.3,5,0,0,5
+Dec 22 2026  9:00AM,2026-10-31,Southwest Region,Lenowisco,Urgent Care,,2026,43,1.1,2.4,0.0,3.4,*,9,0,13
+Dec 22 2026  9:00AM,2026-12-05,Southwest Region,Pittsylvania-Danville,Urgent Care,,2026,48,2.7,5.4,0.0,8.1,*,*,0,*
+Dec 22 2026  9:00AM,2026-09-26,Southwest Region,Roanoke,Urgent Care,,2026,38,1.3,0.0,0.0,1.3,5,0,0,5
+Dec 22 2026  9:00AM,2026-11-21,Southwest Region,Roanoke,Urgent Care,,2026,46,3.4,7.5,0.0,10.7,15,33,0,47
+Dec 22 2026  9:00AM,2026-11-28,Eastern Region,Chesapeake,Urgent Care,,2026,47,1.4,9.4,0.0,10.8,30,197,0,227
+Dec 22 2026  9:00AM,2026-11-07,Southwest Region,West Piedmont,Urgent Care,,2026,44,4.0,2.2,0.0,5.8,11,6,0,16
+Dec 22 2026  9:00AM,2026-12-12,Southwest Region,West Piedmont,Urgent Care,,2026,49,6.8,7.4,1.2,15.4,23,25,*,52
+Dec 22 2026  9:00AM,2026-09-05,Southwest Region,Mount Rogers,Urgent Care,,2026,35,0.8,0.0,0.0,0.8,6,0,0,6
+Dec 22 2026  9:00AM,2026-09-26,Southwest Region,Mount Rogers,Urgent Care,,2026,38,0.6,0.5,0.0,1.1,*,*,0,7
+Dec 22 2026  9:00AM,2026-09-12,Southwest Region,New River,Urgent Care,,2026,36,1.4,1.1,0.0,2.4,9,7,0,16
+Dec 22 2026  9:00AM,2026-11-21,Southwest Region,New River,Urgent Care,,2026,46,3.4,7.5,0.0,10.9,25,56,0,81
+Dec 22 2026  9:00AM,2026-12-19,Southwest Region,New River,Urgent Care,,2026,50,4.6,6.8,0.0,11.3,33,49,0,82
+Dec 22 2026  9:00AM,2026-09-05,Southwest Region,Pittsylvania-Danville,Urgent Care,,2026,35,3.3,0.0,0.0,3.3,*,0,0,*
+Dec 22 2026  9:00AM,2026-09-26,Eastern Region,Hampton,Urgent Care,,2026,38,0.9,1.1,0.0,2.0,11,14,0,25
+Dec 22 2026  9:00AM,2026-10-03,Eastern Region,Hampton,Urgent Care,,2026,39,1.0,1.0,0.0,2.0,14,13,0,27
+Dec 22 2026  9:00AM,2026-10-10,Eastern Region,Hampton,Urgent Care,,2026,40,0.5,0.8,0.0,1.3,7,11,0,18
+Dec 22 2026  9:00AM,2026-11-21,Eastern Region,Hampton,Urgent Care,,2026,46,0.8,4.1,0.0,4.9,11,57,0,68
+Dec 22 2026  9:00AM,2026-12-12,Eastern Region,Hampton,Urgent Care,,2026,49,1.2,5.2,0.0,6.3,18,78,0,94
+Dec 22 2026  9:00AM,2026-12-19,Eastern Region,Norfolk,Urgent Care,,2026,50,3.4,6.9,0.1,10.1,59,121,*,178
+Dec 22 2026  9:00AM,2026-10-24,Eastern Region,Portsmouth,Urgent Care,,2026,42,1.9,1.5,0.0,3.4,13,10,0,23
+Dec 22 2026  9:00AM,2026-10-31,Eastern Region,Portsmouth,Urgent Care,,2026,43,1.4,2.3,0.0,3.7,9,15,0,24
+Dec 22 2026  9:00AM,2026-11-21,Eastern Region,Portsmouth,Urgent Care,,2026,46,2.0,4.4,0.0,6.4,15,32,0,47
+Dec 22 2026  9:00AM,2026-11-28,Eastern Region,Portsmouth,Urgent Care,,2026,47,1.2,11.3,0.0,12.3,8,76,0,83
+Dec 22 2026  9:00AM,2026-12-12,Eastern Region,Portsmouth,Urgent Care,,2026,49,3.8,5.7,0.0,9.4,28,42,0,69
+Dec 22 2026  9:00AM,2026-12-12,Southwest Region,Roanoke,Urgent Care,,2026,49,5.1,5.9,0.0,10.8,24,28,0,51
+Dec 22 2026  9:00AM,2026-11-28,Southwest Region,Southwest Region,Urgent Care,,2026,47,4.7,7.5,0.0,12.0,204,324,*,522
+Dec 22 2026  9:00AM,2026-12-05,Southwest Region,Southwest Region,Urgent Care,,2026,48,5.2,5.5,0.0,10.5,272,287,0,549
+Dec 22 2026  9:00AM,2026-09-26,Eastern Region,Three Rivers,Urgent Care,,2026,38,0.9,0.4,0.0,1.3,9,*,0,13
+Dec 22 2026  9:00AM,2026-11-07,Eastern Region,Three Rivers,Urgent Care,,2026,44,1.2,1.1,0.1,2.3,14,13,*,28
+Dec 22 2026  9:00AM,2026-10-31,Eastern Region,Western Tidewater,Urgent Care,,2026,43,2.7,3.4,0.0,5.7,25,32,0,54
+Dec 22 2026  9:00AM,2026-12-05,Eastern Region,Western Tidewater,Urgent Care,,2026,48,2.3,4.6,0.0,6.5,26,51,0,73
+Dec 22 2026  9:00AM,2026-09-19,Southwest Region,Southwest Region,Urgent Care,,2026,37,1.0,0.2,0.0,1.2,39,9,0,48
+Dec 22 2026  9:00AM,2026-10-03,Southwest Region,Southwest Region,Urgent Care,,2026,39,1.1,0.6,0.0,1.7,44,24,0,68
+Dec 22 2026  9:00AM,2026-10-31,Southwest Region,Southwest Region,Urgent Care,,2026,43,1.8,1.9,0.0,3.8,73,78,0,151
+Dec 22 2026  9:00AM,2026-09-12,Northern Region,Alexandria,Urgent Care,,2026,36,1.6,0.4,0.0,2.0,*,*,0,5
+Dec 22 2026  9:00AM,2026-11-21,Southwest Region,West Piedmont,Urgent Care,,2026,46,1.9,4.5,0.4,6.7,5,12,*,18
+Dec 22 2026  9:00AM,2026-11-07,Northern Region,Alexandria,Urgent Care,,2026,44,1.2,5.5,0.0,6.7,*,14,0,17
+Dec 22 2026  9:00AM,2026-09-05,Southwest Region,West Piedmont,Urgent Care,,2026,35,1.6,0.4,0.0,2.1,*,*,0,5
+Dec 22 2026  9:00AM,2026-09-19,Southwest Region,West Piedmont,Urgent Care,,2026,37,0.8,0.0,0.0,0.8,*,0,0,*
+Dec 22 2026  9:00AM,2026-09-05,Northern Region,Fairfax,Urgent Care,,2026,35,2.2,0.6,0.0,2.9,104,29,0,133
+Dec 22 2026  9:00AM,2026-09-12,Northern Region,Loudoun,Urgent Care,,2026,36,2.3,0.5,0.0,2.8,46,11,0,57
+Dec 22 2026  9:00AM,2026-10-10,Southwest Region,West Piedmont,Urgent Care,,2026,40,0.8,0.4,0.0,1.2,*,*,0,*
+Dec 22 2026  9:00AM,2026-10-03,Southwest Region,West Piedmont,Urgent Care,,2026,39,1.9,0.4,0.0,2.2,5,*,0,6
+Dec 22 2026  9:00AM,2026-11-14,Southwest Region,West Piedmont,Urgent Care,,2026,45,3.4,1.9,0.0,5.2,9,5,0,14
+Dec 22 2026  9:00AM,2026-12-05,Southwest Region,West Piedmont,Urgent Care,,2026,48,6.4,7.0,0.0,13.4,22,24,0,46
+Dec 22 2026  9:00AM,2026-12-19,Southwest Region,West Piedmont,Urgent Care,,2026,50,7.3,8.4,0.0,15.7,21,24,0,45
+Dec 22 2026  9:00AM,2026-11-07,Northern Region,Loudoun,Urgent Care,,2026,44,1.7,4.1,0.0,5.9,39,96,*,136
+Dec 22 2026  9:00AM,2026-11-07,Northern Region,Northern Region,Urgent Care,,2026,44,1.6,4.2,0.1,5.8,177,457,6,638
+Dec 22 2026  9:00AM,2026-11-07,Southwest Region,Lenowisco,Urgent Care,,2026,44,2.5,6.5,0.3,9.3,10,26,*,37
+Dec 22 2026  9:00AM,2026-09-05,Northwest Region,Central Shenandoah,Urgent Care,,2026,35,0.9,1.2,0.0,2.0,15,21,0,35
+Dec 22 2026  9:00AM,2026-10-03,Northwest Region,Central Shenandoah,Urgent Care,,2026,39,0.9,1.1,0.0,1.9,14,18,0,30
+Dec 22 2026  9:00AM,2026-10-24,Northwest Region,Central Shenandoah,Urgent Care,,2026,42,1.5,1.9,0.0,3.3,25,32,0,54
+Dec 22 2026  9:00AM,2026-10-31,Northwest Region,Central Shenandoah,Urgent Care,,2026,43,2.3,2.5,0.0,4.5,38,42,0,75
+Dec 22 2026  9:00AM,2026-10-24,Southwest Region,Mount Rogers,Urgent Care,,2026,42,0.4,0.5,0.0,0.9,*,*,0,7
+Dec 22 2026  9:00AM,2026-09-12,Southwest Region,Roanoke,Urgent Care,,2026,36,0.5,1.3,0.0,1.8,*,5,0,7
+Dec 22 2026  9:00AM,2026-09-19,Southwest Region,Roanoke,Urgent Care,,2026,37,1.3,0.2,0.0,1.6,6,*,0,7
+Dec 22 2026  9:00AM,2026-10-17,Southwest Region,Roanoke,Urgent Care,,2026,41,1.7,2.8,0.0,4.5,7,12,0,19
+Dec 22 2026  9:00AM,2026-10-24,Southwest Region,Roanoke,Urgent Care,,2026,42,1.0,1.7,0.0,2.6,*,7,0,11
+Dec 22 2026  9:00AM,2026-09-26,Northwest Region,Rappahannock,Urgent Care,,2026,38,0.9,0.7,0.0,1.6,19,15,0,33
+Dec 22 2026  9:00AM,2026-11-21,Northwest Region,Rappahannock,Urgent Care,,2026,46,1.8,4.8,0.0,6.5,39,105,0,142
+Dec 22 2026  9:00AM,2026-11-28,Northwest Region,Rappahannock Rapidan,Urgent Care,,2026,47,3.5,2.8,0.0,6.3,10,8,0,18
+Dec 22 2026  9:00AM,2026-12-05,Northwest Region,Rappahannock Rapidan,Urgent Care,,2026,48,0.6,4.1,0.0,4.8,*,13,0,15
+Dec 22 2026  9:00AM,2026-10-17,Southwest Region,Southwest Region,Urgent Care,,2026,41,1.4,1.4,0.0,2.7,57,57,0,114
+Dec 22 2026  9:00AM,2026-12-12,Southwest Region,Southwest Region,Urgent Care,,2026,49,4.9,5.8,0.1,10.7,242,284,6,524
+Dec 22 2026  9:00AM,2026-10-10,Central Region,Chesterfield,Urgent Care,,2026,40,1.1,0.9,0.0,2.0,24,19,0,43
+Dec 22 2026  9:00AM,2026-10-24,Central Region,Central Region,Urgent Care,,2026,42,1.4,1.7,0.0,3.0,110,130,0,239
+Dec 22 2026  9:00AM,2026-12-05,Central Region,Chesterfield,Urgent Care,,2026,48,3.4,6.3,0.0,9.7,86,158,0,244
+Dec 22 2026  9:00AM,2026-11-28,Central Region,Central Region,Urgent Care,,2026,47,3.3,7.6,0.0,10.9,261,594,0,851
+Dec 22 2026  9:00AM,2026-09-19,Central Region,Chickahominy,Urgent Care,,2026,37,1.3,0.9,0.0,2.3,10,7,0,17
+Dec 22 2026  9:00AM,2026-09-26,Central Region,Chickahominy,Urgent Care,,2026,38,1.5,1.2,0.0,2.7,11,9,0,20
+Dec 22 2026  9:00AM,2026-09-12,Central Region,Central Region,Urgent Care,,2026,36,1.9,0.6,0.0,2.5,145,42,0,187
+Dec 22 2026  9:00AM,2026-12-05,Central Region,Central Region,Urgent Care,,2026,48,3.6,6.4,0.0,9.9,328,578,0,895
+Dec 22 2026  9:00AM,2026-09-26,Central Region,Chesterfield,Urgent Care,,2026,38,1.3,0.7,0.0,2.1,28,16,0,44
+Dec 22 2026  9:00AM,2026-10-03,Central Region,Chesterfield,Urgent Care,,2026,39,0.8,0.9,0.0,1.7,17,20,0,37
+Dec 22 2026  9:00AM,2026-10-31,Central Region,Chickahominy,Urgent Care,,2026,43,1.5,2.0,0.0,3.4,12,16,0,27
+Dec 22 2026  9:00AM,2026-11-07,Central Region,Chickahominy,Urgent Care,,2026,44,2.3,2.8,0.0,5.0,18,22,0,40
+Dec 22 2026  9:00AM,2026-11-28,Central Region,Chickahominy,Urgent Care,,2026,47,3.0,8.7,0.0,11.7,24,69,0,93
+Dec 22 2026  9:00AM,2026-11-14,Central Region,Chesterfield,Urgent Care,,2026,45,1.9,2.9,0.0,4.7,43,66,0,109
+Dec 22 2026  9:00AM,2026-11-21,Central Region,Chesterfield,Urgent Care,,2026,46,2.8,4.4,0.0,7.1,66,104,0,170
+Dec 22 2026  9:00AM,2026-11-14,Central Region,Chickahominy,Urgent Care,,2026,45,1.7,2.8,0.0,4.5,13,22,0,35
+Dec 22 2026  9:00AM,2026-12-12,Central Region,Chickahominy,Urgent Care,,2026,49,3.6,6.4,0.0,10.0,29,52,0,81
+Dec 22 2026  9:00AM,2026-09-05,Central Region,Chesterfield,Urgent Care,,2026,35,1.1,0.3,0.0,1.4,24,6,0,30
+Dec 22 2026  9:00AM,2026-09-19,Central Region,Chesterfield,Urgent Care,,2026,37,1.6,0.6,0.0,2.2,36,13,0,49
+Dec 22 2026  9:00AM,2026-10-24,Central Region,Chesterfield,Urgent Care,,2026,42,1.2,1.2,0.0,2.4,27,26,0,53
+Dec 22 2026  9:00AM,2026-12-19,Central Region,Chesterfield,Urgent Care,,2026,50,4.4,8.5,0.0,12.9,112,216,0,328
+Dec 22 2026  9:00AM,2026-11-28,Central Region,Crater,Urgent Care,,2026,47,4.0,6.4,0.0,10.4,28,45,0,73
+Dec 22 2026  9:00AM,2026-11-07,Central Region,Henrico,Urgent Care,,2026,44,1.2,3.6,0.0,4.8,26,76,0,102
+Dec 22 2026  9:00AM,2026-09-05,Central Region,Crater,Urgent Care,,2026,35,1.6,0.0,0.0,1.6,12,0,0,12
+Dec 22 2026  9:00AM,2026-09-26,Central Region,Crater,Urgent Care,,2026,38,1.8,0.9,0.0,2.7,13,7,0,20
+Dec 22 2026  9:00AM,2026-10-03,Central Region,Crater,Urgent Care,,2026,39,1.9,0.5,0.0,2.4,14,*,0,18
+Dec 22 2026  9:00AM,2026-10-10,Central Region,Crater,Urgent Care,,2026,40,1.7,0.4,0.0,2.1,12,*,0,15
+Dec 22 2026  9:00AM,2026-10-24,Central Region,Crater,Urgent Care,,2026,42,0.9,1.3,0.0,2.2,7,10,0,17
+Dec 22 2026  9:00AM,2026-09-05,Central Region,Henrico,Urgent Care,,2026,35,1.4,0.3,0.0,1.6,27,5,0,32
+Dec 22 2026  9:00AM,2026-09-05,Central Region,Central Region,Urgent Care,,2026,35,1.4,0.4,0.0,1.8,104,27,0,130
+Dec 22 2026  9:00AM,2026-09-19,Central Region,Central Region,Urgent Care,,2026,37,1.7,0.9,0.0,2.5,133,67,0,199
+Dec 22 2026  9:00AM,2026-10-10,Central Region,Chickahominy,Urgent Care,,2026,40,2.0,1.1,0.0,3.1,15,8,0,23
+Dec 22 2026  9:00AM,2026-11-21,Central Region,Henrico,Urgent Care,,2026,46,2.4,5.2,0.0,7.6,53,116,0,168
+Dec 22 2026  9:00AM,2026-12-19,Central Region,Henrico,Urgent Care,,2026,50,3.8,9.5,0.0,13.2,91,227,0,315
+Dec 22 2026  9:00AM,2026-09-26,Central Region,Richmond,Urgent Care,,2026,38,1.5,0.4,0.0,1.9,18,5,0,23
+Dec 22 2026  9:00AM,2026-10-24,Central Region,Richmond,Urgent Care,,2026,42,1.5,0.8,0.0,2.3,20,11,0,31
+Dec 22 2026  9:00AM,2026-10-31,Central Region,Richmond,Urgent Care,,2026,43,1.5,2.0,0.0,3.5,19,26,0,45
+Dec 22 2026  9:00AM,2026-11-28,Central Region,Richmond,Urgent Care,,2026,47,2.7,6.8,0.0,9.5,32,82,0,114
+Dec 22 2026  9:00AM,2026-10-17,Central Region,Piedmont,Urgent Care,,2026,41,3.0,0.0,0.0,3.0,*,0,0,*
+Dec 22 2026  9:00AM,2026-12-19,Central Region,Piedmont,Urgent Care,,2026,50,4.5,9.6,0.0,14.1,7,15,0,22
+Dec 22 2026  9:00AM,2026-10-17,Eastern Region,Chesapeake,Urgent Care,,2026,41,0.4,1.5,0.0,1.9,9,32,0,41
+Dec 22 2026  9:00AM,2026-10-31,Eastern Region,Chesapeake,Urgent Care,,2026,43,1.1,1.4,0.0,2.6,24,30,0,54
+Dec 22 2026  9:00AM,2026-11-21,Eastern Region,Chesapeake,Urgent Care,,2026,46,1.6,6.6,0.0,8.1,36,151,0,187
+Dec 22 2026  9:00AM,2026-09-12,Central Region,Southside,Urgent Care,,2026,36,2.0,0.6,0.0,2.7,10,*,0,13
+Dec 22 2026  9:00AM,2026-11-14,Eastern Region,Eastern Shore,Urgent Care,,2026,45,0.0,4.2,0.0,4.2,0,*,0,*
+Dec 22 2026  9:00AM,2026-09-12,Central Region,Henrico,Urgent Care,,2026,36,1.8,0.9,0.0,2.8,38,19,0,57
+Dec 22 2026  9:00AM,2026-10-31,Central Region,Henrico,Urgent Care,,2026,43,1.4,3.7,0.0,5.1,30,77,0,107
+Dec 22 2026  9:00AM,2026-11-14,Central Region,Henrico,Urgent Care,,2026,45,1.7,3.3,0.0,5.0,36,70,0,106
+Dec 22 2026  9:00AM,2026-12-05,Central Region,Henrico,Urgent Care,,2026,48,3.6,7.9,0.0,11.3,88,195,0,278
+Dec 22 2026  9:00AM,2026-10-17,Central Region,Crater,Urgent Care,,2026,41,1.8,1.3,0.0,3.0,14,10,0,23
+Dec 22 2026  9:00AM,2026-12-05,Central Region,Crater,Urgent Care,,2026,48,3.3,5.9,0.0,9.2,28,50,0,78
+Dec 22 2026  9:00AM,2026-10-10,Central Region,Henrico,Urgent Care,,2026,40,1.5,1.5,0.0,3.0,32,31,0,63
+Dec 22 2026  9:00AM,2026-12-05,Eastern Region,Hampton,Urgent Care,,2026,48,2.4,5.4,0.1,7.9,36,82,*,119
+Dec 22 2026  9:00AM,2026-12-19,Eastern Region,Hampton,Urgent Care,,2026,50,1.6,4.3,0.0,5.9,25,67,0,92
+Dec 22 2026  9:00AM,2026-09-12,Eastern Region,Eastern Shore,Urgent Care,,2026,36,0.0,0.0,0.0,0.0,0,0,0,0
+Dec 22 2026  9:00AM,2026-11-07,Central Region,Richmond,Urgent Care,,2026,44,1.5,1.8,0.0,3.3,20,24,0,44
+Dec 22 2026  9:00AM,2026-12-12,Eastern Region,Eastern Shore,Urgent Care,,2026,49,8.3,4.2,0.0,12.5,*,*,0,*
+Dec 22 2026  9:00AM,2026-09-05,Eastern Region,Chesapeake,Urgent Care,,2026,35,1.9,0.3,0.0,2.2,35,6,0,41
+Dec 22 2026  9:00AM,2026-12-05,Central Region,Chickahominy,Urgent Care,,2026,48,4.2,4.6,0.0,8.7,37,41,0,77
+Dec 22 2026  9:00AM,2026-12-19,Central Region,Chickahominy,Urgent Care,,2026,50,3.6,7.4,0.0,10.9,28,57,0,84
+Dec 22 2026  9:00AM,2026-10-10,Eastern Region,Portsmouth,Urgent Care,,2026,40,1.3,1.0,0.0,2.3,8,6,0,14
+Dec 22 2026  9:00AM,2026-11-07,Eastern Region,Portsmouth,Urgent Care,,2026,44,1.2,2.0,0.0,3.0,8,13,0,20
+Dec 22 2026  9:00AM,2026-11-14,Eastern Region,Portsmouth,Urgent Care,,2026,45,1.6,2.7,0.0,4.2,11,18,0,28
+Dec 22 2026  9:00AM,2026-09-05,Central Region,Southside,Urgent Care,,2026,35,2.9,2.1,0.0,4.9,17,12,0,28
+Dec 22 2026  9:00AM,2026-12-19,Central Region,Crater,Urgent Care,,2026,50,3.8,4.9,0.1,8.9,29,38,*,68
+Dec 22 2026  9:00AM,2026-12-05,Central Region,Southside,Urgent Care,,2026,48,7.2,6.2,0.0,12.8,51,44,0,91
+Dec 22 2026  9:00AM,2026-12-19,Central Region,Southside,Urgent Care,,2026,50,10.1,8.5,0.0,18.5,69,58,0,126
+Dec 22 2026  9:00AM,2026-09-05,Eastern Region,Norfolk,Urgent Care,,2026,35,1.5,0.5,0.0,1.8,23,7,0,28
+Dec 22 2026  9:00AM,2026-12-05,Eastern Region,Eastern Region,Urgent Care,,2026,48,2.1,5.4,0.0,7.4,365,954,6,1305
+Dec 22 2026  9:00AM,2026-11-21,Eastern Region,Peninsula,Urgent Care,,2026,46,0.9,3.0,0.0,3.8,33,112,0,140
+Dec 22 2026  9:00AM,2026-10-03,Eastern Region,Portsmouth,Urgent Care,,2026,39,1.3,0.8,0.0,2.1,8,5,0,13
+Dec 22 2026  9:00AM,2026-10-17,Eastern Region,Portsmouth,Urgent Care,,2026,41,1.2,0.9,0.0,2.2,8,6,0,14
+Dec 22 2026  9:00AM,2026-12-19,Eastern Region,Portsmouth,Urgent Care,,2026,50,2.6,5.1,0.0,7.8,19,37,0,56
+Dec 22 2026  9:00AM,2026-12-12,Eastern Region,Norfolk,Urgent Care,,2026,49,3.2,6.9,0.0,9.7,57,123,0,174
+Dec 22 2026  9:00AM,2026-09-19,Eastern Region,Eastern Region,Urgent Care,,2026,37,1.4,0.6,0.0,1.9,212,91,0,296
+Dec 22 2026  9:00AM,2026-09-26,Eastern Region,Eastern Region,Urgent Care,,2026,38,1.4,0.9,0.0,2.2,208,137,0,336
+Dec 22 2026  9:00AM,2026-10-17,Eastern Region,Eastern Region,Urgent Care,,2026,41,0.9,1.4,0.0,2.3,146,215,*,362
+Dec 22 2026  9:00AM,2026-09-12,Eastern Region,Peninsula,Urgent Care,,2026,36,0.9,0.2,0.0,1.0,29,7,0,35
+Dec 22 2026  9:00AM,2026-09-05,Eastern Region,Virginia Beach,Urgent Care,,2026,35,1.6,0.6,0.0,2.2,65,24,*,87
+Dec 22 2026  9:00AM,2026-10-31,Eastern Region,Virginia Beach,Urgent Care,,2026,43,1.3,2.1,0.0,3.3,57,93,0,146
+Dec 22 2026  9:00AM,2026-11-28,Eastern Region,Virginia Beach,Urgent Care,,2026,47,2.1,6.8,0.1,8.7,83,270,*,349
+Dec 22 2026  9:00AM,2026-11-14,Eastern Region,Chesapeake,Urgent Care,,2026,45,0.8,2.8,0.0,3.5,16,58,*,74
+Dec 22 2026  9:00AM,2026-10-10,Eastern Region,Peninsula,Urgent Care,,2026,40,0.8,0.6,0.0,1.3,27,18,0,44
+Dec 22 2026  9:00AM,2026-09-12,Eastern Region,Three Rivers,Urgent Care,,2026,36,1.0,0.4,0.3,1.6,11,5,*,18
+Dec 22 2026  9:00AM,2026-09-19,Eastern Region,Virginia Beach,Urgent Care,,2026,37,1.8,0.6,0.0,2.4,78,27,0,102
+Dec 22 2026  9:00AM,2026-11-21,Central Region,Piedmont,Urgent Care,,2026,46,2.5,5.0,0.0,7.5,*,8,0,12
+Dec 22 2026  9:00AM,2026-09-05,Eastern Region,Western Tidewater,Urgent Care,,2026,35,1.4,0.4,0.0,1.9,14,*,0,18
+Dec 22 2026  9:00AM,2026-09-05,Eastern Region,Eastern Region,Urgent Care,,2026,35,1.3,0.4,0.0,1.7,190,57,*,243
+Dec 22 2026  9:00AM,2026-10-10,Eastern Region,Eastern Region,Urgent Care,,2026,40,1.0,1.1,0.0,2.1,157,173,*,326
+Dec 22 2026  9:00AM,2026-09-19,Central Region,Richmond,Urgent Care,,2026,37,1.7,0.2,0.0,1.9,23,*,0,26
+Dec 22 2026  9:00AM,2026-10-10,Central Region,Richmond,Urgent Care,,2026,40,1.1,0.9,0.0,2.1,14,12,0,26
+Dec 22 2026  9:00AM,2026-09-12,Eastern Region,Hampton,Urgent Care,,2026,36,1.7,0.4,0.0,2.0,23,5,0,27
+Dec 22 2026  9:00AM,2026-10-17,Eastern Region,Hampton,Urgent Care,,2026,41,0.5,0.8,0.0,1.3,7,11,0,18
+Dec 22 2026  9:00AM,2026-10-24,Eastern Region,Hampton,Urgent Care,,2026,42,0.5,1.7,0.0,2.2,7,23,0,30
+Dec 22 2026  9:00AM,2026-11-07,Eastern Region,Hampton,Urgent Care,,2026,44,0.4,2.5,0.0,3.0,6,36,0,42
+Dec 22 2026  9:00AM,2026-10-24,Eastern Region,Western Tidewater,Urgent Care,,2026,42,1.7,2.0,0.0,3.5,17,19,0,34
+Dec 22 2026  9:00AM,2026-11-07,Eastern Region,Western Tidewater,Urgent Care,,2026,44,1.3,3.1,0.1,4.5,14,32,*,47
+Dec 22 2026  9:00AM,2026-09-12,Eastern Region,Portsmouth,Urgent Care,,2026,36,2.0,0.8,0.0,2.8,13,5,0,18
+Dec 22 2026  9:00AM,2026-09-26,Eastern Region,Portsmouth,Urgent Care,,2026,38,1.5,1.2,0.0,2.7,10,8,0,18
+Dec 22 2026  9:00AM,2026-12-05,Eastern Region,Three Rivers,Urgent Care,,2026,48,1.5,2.4,0.2,4.0,18,30,*,49
+Dec 22 2026  9:00AM,2026-12-12,Eastern Region,Three Rivers,Urgent Care,,2026,49,2.2,3.2,0.1,5.3,26,37,*,62
+Dec 22 2026  9:00AM,2026-09-19,Eastern Region,Three Rivers,Urgent Care,,2026,37,0.7,0.5,0.0,1.2,8,6,0,14
+Dec 22 2026  9:00AM,2026-10-03,Eastern Region,Three Rivers,Urgent Care,,2026,39,0.6,1.1,0.1,1.8,6,11,*,18
+Dec 22 2026  9:00AM,2026-10-31,Eastern Region,Three Rivers,Urgent Care,,2026,43,1.1,1.6,0.1,2.7,13,19,*,32
+Dec 22 2026  9:00AM,2026-11-28,Eastern Region,Three Rivers,Urgent Care,,2026,47,1.6,3.5,0.1,5.1,15,32,*,47
+Dec 22 2026  9:00AM,2026-09-26,Eastern Region,Chesapeake,Urgent Care,,2026,38,1.9,0.6,0.0,2.5,41,14,0,55
+Dec 22 2026  9:00AM,2026-11-07,Eastern Region,Chesapeake,Urgent Care,,2026,44,0.9,3.2,0.0,4.2,19,68,*,88
+Dec 22 2026  9:00AM,2026-12-05,Eastern Region,Chesapeake,Urgent Care,,2026,48,2.0,7.9,0.0,9.9,50,196,0,244
+Dec 22 2026  9:00AM,2026-11-28,Eastern Region,Hampton,Urgent Care,,2026,47,1.4,7.9,0.0,9.3,18,99,0,117
+Dec 22 2026  9:00AM,2026-10-10,Central Region,Southside,Urgent Care,,2026,40,2.0,1.8,0.0,3.9,11,10,0,21
+Dec 22 2026  9:00AM,2026-09-19,Northern Region,Alexandria,Urgent Care,,2026,37,0.5,1.0,0.0,1.5,*,*,0,*
+Dec 22 2026  9:00AM,2026-11-21,Eastern Region,Eastern Region,Urgent Care,,2026,46,1.4,4.3,0.0,5.6,240,721,*,949
+Dec 22 2026  9:00AM,2026-10-10,Northern Region,Fairfax,Urgent Care,,2026,40,2.1,2.0,0.0,4.1,104,103,*,208
+Dec 22 2026  9:00AM,2026-11-14,Northern Region,Fairfax,Urgent Care,,2026,45,1.9,4.9,0.1,6.8,109,273,*,381
+Dec 22 2026  9:00AM,2026-11-21,Northern Region,Fairfax,Urgent Care,,2026,46,1.8,5.0,0.0,6.8,99,281,*,381
+Dec 22 2026  9:00AM,2026-09-19,Central Region,Southside,Urgent Care,,2026,37,1.8,3.9,0.0,5.5,9,19,0,27
+Dec 22 2026  9:00AM,2026-10-17,Central Region,Southside,Urgent Care,,2026,41,1.2,1.6,0.0,2.8,6,8,0,14
+Dec 22 2026  9:00AM,2026-09-12,Eastern Region,Virginia Beach,Urgent Care,,2026,36,1.6,0.5,0.0,2.1,67,22,*,89
+Dec 22 2026  9:00AM,2026-10-10,Eastern Region,Virginia Beach,Urgent Care,,2026,40,1.3,1.3,0.0,2.6,55,55,*,109
+Dec 22 2026  9:00AM,2026-10-17,Northern Region,Northern Region,Urgent Care,,2026,41,1.7,1.9,0.1,3.6,169,189,7,364
+Dec 22 2026  9:00AM,2026-11-14,Northern Region,Northern Region,Urgent Care,,2026,45,1.7,4.2,0.1,5.9,185,453,10,641
+Dec 22 2026  9:00AM,2026-09-12,Northern Region,Fairfax,Urgent Care,,2026,36,2.0,1.0,0.0,3.0,106,52,*,159
+Dec 22 2026  9:00AM,2026-09-26,Northern Region,Fairfax,Urgent Care,,2026,38,2.1,1.0,0.1,3.2,99,49,6,153
+Dec 22 2026  9:00AM,2026-10-17,Northern Region,Fairfax,Urgent Care,,2026,41,1.9,1.9,0.1,3.8,96,98,*,197
+Dec 22 2026  9:00AM,2026-10-24,Northern Region,Fairfax,Urgent Care,,2026,42,1.4,2.9,0.0,4.3,71,148,*,221
+Dec 22 2026  9:00AM,2026-09-12,Northern Region,Arlington,Urgent Care,,2026,36,1.5,0.3,0.0,1.8,5,*,0,6
+Dec 22 2026  9:00AM,2026-10-10,Northern Region,Arlington,Urgent Care,,2026,40,2.0,1.1,0.0,3.1,7,*,0,11
+Dec 22 2026  9:00AM,2026-11-07,Northern Region,Arlington,Urgent Care,,2026,44,2.1,4.1,0.0,6.2,8,16,0,24
+Dec 22 2026  9:00AM,2026-11-14,Northern Region,Arlington,Urgent Care,,2026,45,1.9,4.4,0.0,6.4,7,16,0,23
+Dec 22 2026  9:00AM,2026-09-05,Northern Region,Arlington,Urgent Care,,2026,35,0.9,0.0,0.0,0.9,*,0,0,*
+Dec 22 2026  9:00AM,2026-10-17,Northern Region,Arlington,Urgent Care,,2026,41,1.0,1.8,0.0,2.9,*,7,0,11
+Dec 22 2026  9:00AM,2026-09-26,Eastern Region,Western Tidewater,Urgent Care,,2026,38,1.4,1.1,0.0,2.4,14,11,0,24
+Dec 22 2026  9:00AM,2026-09-05,Eastern Region,Hampton,Urgent Care,,2026,35,1.0,0.3,0.0,1.3,13,*,0,17
+Dec 22 2026  9:00AM,2026-09-19,Eastern Region,Hampton,Urgent Care,,2026,37,0.8,0.2,0.0,1.0,11,*,0,14
+Dec 22 2026  9:00AM,2026-10-31,Eastern Region,Hampton,Urgent Care,,2026,43,0.3,1.6,0.0,1.9,*,21,0,25
+Dec 22 2026  9:00AM,2026-09-05,Northern Region,Loudoun,Urgent Care,,2026,35,2.2,0.3,0.1,2.5,42,6,*,49
+Dec 22 2026  9:00AM,2026-09-26,Northern Region,Loudoun,Urgent Care,,2026,38,2.1,0.9,0.0,2.9,40,18,0,57
+Dec 22 2026  9:00AM,2026-12-05,Northern Region,Loudoun,Urgent Care,,2026,48,3.5,7.7,0.0,11.2,88,195,0,283
+Dec 22 2026  9:00AM,2026-12-19,Northern Region,Alexandria,Urgent Care,,2026,50,0.8,7.7,0.0,8.5,*,19,0,21
+Dec 22 2026  9:00AM,2026-10-10,Eastern Region,Western Tidewater,Urgent Care,,2026,40,1.3,1.3,0.1,2.7,13,13,*,27
+Dec 22 2026  9:00AM,2026-11-28,Eastern Region,Western Tidewater,Urgent Care,,2026,47,3.5,6.3,0.0,9.3,31,56,0,83
+Dec 22 2026  9:00AM,2026-12-12,Eastern Region,Western Tidewater,Urgent Care,,2026,49,2.4,6.6,0.0,8.5,26,72,0,93
+Dec 22 2026  9:00AM,2026-12-05,Northern Region,Fairfax,Urgent Care,,2026,48,2.9,6.9,0.0,9.8,176,428,*,601
+Dec 22 2026  9:00AM,2026-12-12,Eastern Region,Virginia Beach,Urgent Care,,2026,49,3.0,6.3,0.0,9.2,143,299,*,436
+Dec 22 2026  9:00AM,2026-11-21,Eastern Region,Western Tidewater,Urgent Care,,2026,46,2.1,5.5,0.0,7.4,24,64,0,86
+Dec 22 2026  9:00AM,2026-11-21,Northern Region,Northern Region,Urgent Care,,2026,46,2.0,4.6,0.0,6.7,224,505,*,730
+Dec 22 2026  9:00AM,2026-10-24,Northern Region,Northern Region,Urgent Care,,2026,42,1.5,2.7,0.0,4.3,154,276,*,432
+Dec 22 2026  9:00AM,2026-09-12,Northern Region,Prince William,Urgent Care,,2026,36,2.2,0.7,0.0,2.9,53,18,0,70
+Dec 22 2026  9:00AM,2026-10-24,Northern Region,Prince William,Urgent Care,,2026,42,1.8,2.1,0.0,4.0,42,48,*,91
+Dec 22 2026  9:00AM,2026-11-07,Northern Region,Prince William,Urgent Care,,2026,44,1.7,4.1,0.1,5.9,42,98,*,142
+Dec 22 2026  9:00AM,2026-11-21,Northern Region,Prince William,Urgent Care,,2026,46,2.8,4.8,0.0,7.6,67,114,*,180
+Dec 22 2026  9:00AM,2026-09-19,Northern Region,Prince William,Urgent Care,,2026,37,1.9,0.7,0.1,2.7,46,17,*,65
+Dec 22 2026  9:00AM,2026-10-31,Northern Region,Prince William,Urgent Care,,2026,43,1.9,2.6,0.1,4.6,44,59,*,105
+Dec 22 2026  9:00AM,2026-12-19,Northern Region,Arlington,Urgent Care,,2026,50,2.5,9.8,0.0,12.3,12,47,0,59
+Dec 22 2026  9:00AM,2026-11-28,Northern Region,Prince William,Urgent Care,,2026,47,2.1,7.0,0.0,9.1,48,158,*,207
+Dec 22 2026  9:00AM,2026-09-26,Northern Region,Prince William,Urgent Care,,2026,38,1.7,1.1,0.0,2.8,38,23,*,60
+Dec 22 2026  9:00AM,2026-10-17,Eastern Region,Peninsula,Urgent Care,,2026,41,1.0,0.8,0.0,1.8,33,27,*,61
+Dec 22 2026  9:00AM,2026-11-28,Eastern Region,Peninsula,Urgent Care,,2026,47,1.1,4.2,0.0,5.1,34,135,0,163
+Dec 22 2026  9:00AM,2026-10-10,Northwest Region,Central Shenandoah,Urgent Care,,2026,40,0.7,1.5,0.2,2.2,11,25,*,38
+Dec 22 2026  9:00AM,2026-09-26,Northern Region,Arlington,Urgent Care,,2026,38,2.1,0.9,0.0,3.0,7,*,0,10
+Dec 22 2026  9:00AM,2026-11-21,Northern Region,Arlington,Urgent Care,,2026,46,1.4,4.6,0.0,6.0,6,20,0,26
+Dec 22 2026  9:00AM,2026-11-28,Northern Region,Arlington,Urgent Care,,2026,47,2.8,7.0,0.0,9.8,11,27,0,38
+Dec 22 2026  9:00AM,2026-09-12,Eastern Region,Western Tidewater,Urgent Care,,2026,36,1.7,0.3,0.0,2.0,17,*,0,20
+Dec 22 2026  9:00AM,2026-10-17,Eastern Region,Western Tidewater,Urgent Care,,2026,41,2.1,1.9,0.0,3.8,20,18,0,37
+Dec 22 2026  9:00AM,2026-11-14,Eastern Region,Western Tidewater,Urgent Care,,2026,45,2.4,2.6,0.0,4.8,26,29,0,53
+Dec 22 2026  9:00AM,2026-11-28,Northern Region,Alexandria,Urgent Care,,2026,47,0.9,7.1,0.0,8.1,*,15,0,17
+Dec 22 2026  9:00AM,2026-10-03,Northern Region,Fairfax,Urgent Care,,2026,39,2.2,1.2,0.1,3.4,109,60,*,170
+Dec 22 2026  9:00AM,2026-10-31,Northern Region,Fairfax,Urgent Care,,2026,43,1.6,4.8,0.0,6.4,84,245,0,327
+Dec 22 2026  9:00AM,2026-11-28,Northern Region,Fairfax,Urgent Care,,2026,47,2.1,7.9,0.0,10.0,121,447,*,567
+Dec 22 2026  9:00AM,2026-09-05,Northern Region,Alexandria,Urgent Care,,2026,35,2.3,0.0,0.0,2.3,5,0,0,5
+Dec 22 2026  9:00AM,2026-10-03,Northern Region,Alexandria,Urgent Care,,2026,39,1.6,4.3,0.0,5.9,*,11,0,15
+Dec 22 2026  9:00AM,2026-09-19,Eastern Region,Norfolk,Urgent Care,,2026,37,1.8,1.1,0.0,2.7,29,18,0,44
+Dec 22 2026  9:00AM,2026-10-24,Eastern Region,Norfolk,Urgent Care,,2026,42,1.2,2.2,0.0,3.4,21,37,0,57
+Dec 22 2026  9:00AM,2026-11-07,Eastern Region,Norfolk,Urgent Care,,2026,44,1.6,2.8,0.0,4.3,28,49,0,74
+Dec 22 2026  9:00AM,2026-11-14,Eastern Region,Norfolk,Urgent Care,,2026,45,1.6,2.8,0.0,4.4,29,50,0,79
+Dec 22 2026  9:00AM,2026-12-05,Eastern Region,Norfolk,Urgent Care,,2026,48,2.9,6.3,0.1,9.0,51,112,*,161
+Dec 22 2026  9:00AM,2026-10-03,Eastern Region,Virginia Beach,Urgent Care,,2026,39,1.6,1.1,0.0,2.7,66,47,*,112
+Dec 22 2026  9:00AM,2026-11-14,Eastern Region,Virginia Beach,Urgent Care,,2026,45,1.4,2.9,0.0,4.2,64,128,0,188
+Dec 22 2026  9:00AM,2026-11-21,Eastern Region,Virginia Beach,Urgent Care,,2026,46,1.7,3.9,0.0,5.5,78,180,0,256
+Dec 22 2026  9:00AM,2026-09-05,Northern Region,Prince William,Urgent Care,,2026,35,2.2,0.5,0.0,2.7,52,11,0,63
+Dec 22 2026  9:00AM,2026-09-12,Northwest Region,Blue Ridge,Urgent Care,,2026,36,1.2,0.7,0.0,2.0,5,*,0,8
+Dec 22 2026  9:00AM,2026-09-19,Northwest Region,Blue Ridge,Urgent Care,,2026,37,0.6,0.9,0.0,1.2,*,*,0,*
+Dec 22 2026  9:00AM,2026-10-03,Northwest Region,Blue Ridge,Urgent Care,,2026,39,1.7,2.3,0.0,4.0,6,8,0,14
+Dec 22 2026  9:00AM,2026-11-28,Northwest Region,Blue Ridge,Urgent Care,,2026,47,3.3,4.4,0.0,7.3,17,23,0,38
+Dec 22 2026  9:00AM,2026-10-03,Northern Region,Loudoun,Urgent Care,,2026,39,1.5,1.0,0.0,2.6,31,21,0,52
+Dec 22 2026  9:00AM,2026-10-10,Northern Region,Loudoun,Urgent Care,,2026,40,2.0,1.9,0.0,3.9,42,39,0,81
+Dec 22 2026  9:00AM,2026-10-17,Northern Region,Loudoun,Urgent Care,,2026,41,1.7,2.1,0.0,3.9,35,44,*,80
+Dec 22 2026  9:00AM,2026-09-12,Northern Region,Northern Region,Urgent Care,,2026,36,2.1,0.8,0.0,2.9,214,83,*,297
+Dec 22 2026  9:00AM,2026-09-05,Northwest Region,Northwest Region,Urgent Care,,2026,35,1.3,0.7,0.0,1.9,81,43,0,121
+Dec 22 2026  9:00AM,2026-09-05,Eastern Region,Three Rivers,Urgent Care,,2026,35,0.8,0.3,0.0,1.1,9,*,0,13
+Dec 22 2026  9:00AM,2026-10-24,Eastern Region,Three Rivers,Urgent Care,,2026,42,1.2,1.5,0.0,2.7,14,18,0,31
+Dec 22 2026  9:00AM,2026-10-17,Northwest Region,Blue Ridge,Urgent Care,,2026,41,1.0,1.8,0.0,2.9,*,7,0,11
+Dec 22 2026  9:00AM,2026-09-19,Northwest Region,Lord Fairfax,Urgent Care,,2026,37,1.1,1.7,0.0,2.8,18,28,0,45
+Dec 22 2026  9:00AM,2026-10-24,Northwest Region,Lord Fairfax,Urgent Care,,2026,42,1.3,2.5,0.0,3.8,21,41,0,62
+Dec 22 2026  9:00AM,2026-11-28,Northwest Region,Lord Fairfax,Urgent Care,,2026,47,4.0,4.2,0.0,8.1,59,62,0,120
+Dec 22 2026  9:00AM,2026-11-07,Northwest Region,Lord Fairfax,Urgent Care,,2026,44,1.7,2.8,0.0,4.3,30,48,0,75
+Dec 22 2026  9:00AM,2026-09-26,Northern Region,Alexandria,Urgent Care,,2026,38,2.2,1.3,0.4,3.9,5,*,*,9
+Dec 22 2026  9:00AM,2026-10-10,Northern Region,Alexandria,Urgent Care,,2026,40,2.4,1.2,0.0,3.6,6,*,0,9
+Dec 22 2026  9:00AM,2026-11-14,Northern Region,Alexandria,Urgent Care,,2026,45,1.6,1.9,0.0,3.5,*,5,0,9
+Dec 22 2026  9:00AM,2026-10-03,Northern Region,Northern Region,Urgent Care,,2026,39,1.9,1.1,0.0,3.0,185,110,*,296
+Dec 22 2026  9:00AM,2026-10-10,Northern Region,Northern Region,Urgent Care,,2026,40,2.0,2.0,0.0,4.0,204,196,*,400
+Dec 22 2026  9:00AM,2026-10-10,Northwest Region,Lord Fairfax,Urgent Care,,2026,40,1.3,1.6,0.0,2.9,21,26,0,47
+Dec 22 2026  9:00AM,2026-12-05,Northwest Region,Lord Fairfax,Urgent Care,,2026,48,3.4,5.2,0.1,8.4,62,94,*,153
+Dec 22 2026  9:00AM,2026-12-12,Northwest Region,Lord Fairfax,Urgent Care,,2026,49,2.8,5.2,0.1,8.0,48,88,*,135
+Dec 22 2026  9:00AM,2026-11-28,Northern Region,Northern Region,Urgent Care,,2026,47,2.3,7.4,0.1,9.7,246,808,7,1057
+Dec 22 2026  9:00AM,2026-10-10,Northwest Region,Rappahannock Rapidan,Urgent Care,,2026,40,1.9,1.5,0.0,3.4,5,*,0,9
+Dec 22 2026  9:00AM,2026-09-12,Northwest Region,Central Shenandoah,Urgent Care,,2026,36,0.7,1.2,0.1,1.8,12,19,*,30
+Dec 22 2026  9:00AM,2026-11-07,Northwest Region,Central Shenandoah,Urgent Care,,2026,44,1.9,2.9,0.1,4.5,33,49,*,78
+Dec 22 2026  9:00AM,2026-10-31,Northern Region,Loudoun,Urgent Care,,2026,43,1.7,3.1,0.0,4.8,36,65,0,99
+Dec 22 2026  9:00AM,2026-11-14,Northern Region,Loudoun,Urgent Care,,2026,45,1.1,3.4,0.1,4.6,25,75,*,100
+Dec 22 2026  9:00AM,2026-12-12,Northern Region,Loudoun,Urgent Care,,2026,49,3.3,6.2,0.0,9.6,82,152,*,235
+Dec 22 2026  9:00AM,2026-12-19,Northern Region,Loudoun,Urgent Care,,2026,50,3.6,7.9,0.1,11.6,93,206,*,301
+Dec 22 2026  9:00AM,2026-09-05,Northwest Region,Rappahannock Rapidan,Urgent Care,,2026,35,1.2,0.0,0.0,1.2,*,0,0,*
+Dec 22 2026  9:00AM,2026-09-19,Northwest Region,Rappahannock Rapidan,Urgent Care,,2026,37,1.0,0.7,0.0,1.7,*,*,0,5
+Dec 22 2026  9:00AM,2026-10-24,Northwest Region,Northwest Region,Urgent Care,,2026,42,1.4,2.0,0.0,3.3,83,121,0,200
+Dec 22 2026  9:00AM,2026-12-05,Northwest Region,Northwest Region,Urgent Care,,2026,48,3.0,5.9,0.0,8.8,214,422,*,627
+Dec 22 2026  9:00AM,2026-10-03,Northwest Region,Rappahannock Rapidan,Urgent Care,,2026,39,1.1,0.0,0.0,1.1,*,0,0,*
+Dec 22 2026  9:00AM,2026-11-14,Northwest Region,Northwest Region,Urgent Care,,2026,45,1.7,3.2,0.0,4.8,105,200,*,303
+Dec 22 2026  9:00AM,2026-09-19,Northern Region,Arlington,Urgent Care,,2026,37,2.6,1.0,0.0,3.6,10,*,0,14
+Dec 22 2026  9:00AM,2026-10-31,Northern Region,Arlington,Urgent Care,,2026,43,1.0,4.5,0.0,5.5,*,19,0,23
+Dec 22 2026  9:00AM,2026-09-05,Northwest Region,Lord Fairfax,Urgent Care,,2026,35,1.4,1.0,0.0,2.4,24,18,0,41
+Dec 22 2026  9:00AM,2026-11-21,Northwest Region,Lord Fairfax,Urgent Care,,2026,46,3.1,4.3,0.0,7.2,54,74,0,125
+Dec 22 2026  9:00AM,2026-10-03,Southwest Region,Alleghany,Urgent Care,,2026,39,1.5,0.4,0.0,1.9,16,*,0,20
+Dec 22 2026  9:00AM,2026-10-10,Southwest Region,Alleghany,Urgent Care,,2026,40,1.5,0.6,0.0,2.1,16,6,0,22
+Dec 22 2026  9:00AM,2026-11-28,Northwest Region,Rappahannock,Urgent Care,,2026,47,2.5,7.4,0.0,9.8,47,141,0,188
+Dec 22 2026  9:00AM,2026-10-31,Northwest Region,Rappahannock Rapidan,Urgent Care,,2026,43,1.4,3.6,0.0,5.1,*,10,0,14
+Dec 22 2026  9:00AM,2026-12-05,Northwest Region,Blue Ridge,Urgent Care,,2026,48,3.8,5.1,0.0,8.9,21,28,0,49
+Dec 22 2026  9:00AM,2026-12-19,Northwest Region,Blue Ridge,Urgent Care,,2026,50,1.9,7.3,0.0,9.2,10,39,0,49
+Dec 22 2026  9:00AM,2026-11-07,Northwest Region,Rappahannock Rapidan,Urgent Care,,2026,44,1.3,1.3,0.0,2.6,*,*,0,8
+Dec 22 2026  9:00AM,2026-12-12,Northwest Region,Rappahannock Rapidan,Urgent Care,,2026,49,2.3,5.6,0.0,7.5,7,17,0,23
+Dec 22 2026  9:00AM,2026-09-19,Southwest Region,Cumberland Plateau,Urgent Care,,2026,37,1.1,0.0,0.0,1.1,*,0,0,*
+Dec 22 2026  9:00AM,2026-10-03,Southwest Region,Cumberland Plateau,Urgent Care,,2026,39,1.5,0.7,0.0,2.2,*,*,0,6
+Dec 22 2026  9:00AM,2026-11-28,Southwest Region,Cumberland Plateau,Urgent Care,,2026,47,5.1,8.5,0.0,13.6,15,25,0,40
+Dec 22 2026  9:00AM,2026-12-05,Southwest Region,Cumberland Plateau,Urgent Care,,2026,48,4.3,6.3,0.0,10.6,17,25,0,42
+Dec 22 2026  9:00AM,2026-12-19,Southwest Region,Cumberland Plateau,Urgent Care,,2026,50,4.7,7.7,0.0,12.4,17,28,0,45
+Dec 22 2026  9:00AM,2026-09-19,Northwest Region,Central Shenandoah,Urgent Care,,2026,37,0.9,0.9,0.0,1.8,15,15,0,30
+Dec 22 2026  9:00AM,2026-12-12,Northwest Region,Central Shenandoah,Urgent Care,,2026,49,3.9,5.9,0.0,9.2,77,118,0,183
+Dec 22 2026  9:00AM,2026-09-05,Southwest Region,Cumberland Plateau,Urgent Care,,2026,35,0.0,0.0,0.0,0.0,0,0,0,0
+Dec 22 2026  9:00AM,2026-09-26,Southwest Region,Cumberland Plateau,Urgent Care,,2026,38,0.7,0.0,0.0,0.7,*,0,0,*
+Dec 22 2026  9:00AM,2026-10-03,Northern Region,Prince William,Urgent Care,,2026,39,1.7,0.6,0.0,2.4,37,14,0,51
+Dec 22 2026  9:00AM,2026-09-05,Northwest Region,Rappahannock,Urgent Care,,2026,35,1.7,0.2,0.0,1.8,37,*,0,40
+Dec 22 2026  9:00AM,2026-11-14,Southwest Region,Alleghany,Urgent Care,,2026,45,2.9,3.2,0.1,6.1,34,38,*,72
+Dec 22 2026  9:00AM,2026-12-05,Northern Region,Prince William,Urgent Care,,2026,48,2.8,6.4,0.0,9.0,76,174,*,246
+Dec 22 2026  9:00AM,2026-12-19,Northern Region,Prince William,Urgent Care,,2026,50,3.2,6.5,0.1,9.6,84,173,*,254
+Dec 22 2026  9:00AM,2026-09-12,Southwest Region,Alleghany,Urgent Care,,2026,36,0.9,0.3,0.0,1.0,10,*,0,12
+Dec 22 2026  9:00AM,2026-09-19,Southwest Region,Alleghany,Urgent Care,,2026,37,1.1,0.5,0.0,1.6,12,5,0,17
+Dec 22 2026  9:00AM,2026-11-07,Southwest Region,Alleghany,Urgent Care,,2026,44,2.9,3.3,0.1,6.3,34,39,*,74
+Dec 22 2026  9:00AM,2026-09-19,Northwest Region,Northwest Region,Urgent Care,,2026,37,1.2,0.9,0.0,2.0,70,56,0,123
+Dec 22 2026  9:00AM,2026-10-10,Northwest Region,Northwest Region,Urgent Care,,2026,40,1.1,1.3,0.1,2.4,67,75,5,145
+Dec 22 2026  9:00AM,2026-10-31,Northwest Region,Northwest Region,Urgent Care,,2026,43,1.5,2.8,0.0,4.1,91,172,0,256
+Dec 22 2026  9:00AM,2026-11-21,Northwest Region,Northwest Region,Urgent Care,,2026,46,2.3,4.6,0.0,6.7,150,305,0,443
+Dec 22 2026  9:00AM,2026-10-03,Northwest Region,Northwest Region,Urgent Care,,2026,39,1.2,1.3,0.0,2.4,74,76,0,147
+Dec 22 2026  9:00AM,2026-11-07,Northwest Region,Northwest Region,Urgent Care,,2026,44,1.8,2.8,0.0,4.5,116,185,*,293
+Dec 22 2026  9:00AM,2026-11-28,Northwest Region,Northwest Region,Urgent Care,,2026,47,3.2,6.3,0.0,9.3,187,366,0,543
+Dec 22 2026  9:00AM,2026-10-10,Northwest Region,Rappahannock,Urgent Care,,2026,40,1.2,0.8,0.0,2.0,25,16,0,41
+Dec 22 2026  9:00AM,2026-10-17,Southwest Region,Cumberland Plateau,Urgent Care,,2026,41,1.9,0.3,0.0,2.2,6,*,0,7
+Dec 22 2026  9:00AM,2026-10-31,Southwest Region,Cumberland Plateau,Urgent Care,,2026,43,4.5,0.6,0.0,5.2,14,*,0,16
+Dec 22 2026  9:00AM,2026-11-07,Southwest Region,Cumberland Plateau,Urgent Care,,2026,44,1.8,0.6,0.0,2.4,6,*,0,8
+Dec 22 2026  9:00AM,2026-11-14,Southwest Region,Cumberland Plateau,Urgent Care,,2026,45,3.8,2.8,0.3,6.6,12,9,*,21
+Dec 22 2026  9:00AM,2026-12-12,Northwest Region,Rappahannock,Urgent Care,,2026,49,2.8,7.7,0.0,10.5,65,176,0,241
+Dec 22 2026  9:00AM,2026-09-19,Southwest Region,Central Virginia,Urgent Care,,2026,37,1.4,0.5,0.0,1.8,*,*,0,*
+Dec 22 2026  9:00AM,2026-12-12,Southwest Region,Central Virginia,Urgent Care,,2026,49,6.1,8.7,0.0,14.4,16,23,0,38
+Dec 22 2026  9:00AM,2026-10-17,Southwest Region,Lenowisco,Urgent Care,,2026,41,2.3,0.0,0.0,2.3,9,0,0,9
+Dec 22 2026  9:00AM,2026-12-19,Southwest Region,Lenowisco,Urgent Care,,2026,50,7.3,7.6,0.0,14.9,30,31,0,61
+Dec 22 2026  9:00AM,2026-09-12,Out of State,Out of State,Urgent Care,,2026,36,1.4,1.2,0.0,2.6,25,20,0,45
+Dec 22 2026  9:00AM,2026-09-12,Northwest Region,Rappahannock Rapidan,Urgent Care,,2026,36,1.9,0.8,0.0,2.6,5,*,0,7
+Dec 22 2026  9:00AM,2026-09-26,Northwest Region,Rappahannock Rapidan,Urgent Care,,2026,38,1.1,0.7,0.0,1.8,*,*,0,5
+Dec 22 2026  9:00AM,2026-11-21,Northwest Region,Rappahannock Rapidan,Urgent Care,,2026,46,1.3,3.2,0.0,4.4,*,10,0,14
+Dec 22 2026  9:00AM,2026-09-26,Southwest Region,Alleghany,Urgent Care,,2026,38,1.0,0.5,0.0,1.5,11,5,0,16
+Dec 22 2026  9:00AM,2026-10-24,Southwest Region,Alleghany,Urgent Care,,2026,42,1.6,1.8,0.0,3.5,17,19,0,36
+Dec 22 2026  9:00AM,2026-10-17,Southwest Region,Alleghany,Urgent Care,,2026,41,1.4,1.8,0.0,3.2,16,20,0,36
+Dec 22 2026  9:00AM,2026-10-31,Southwest Region,Alleghany,Urgent Care,,2026,43,1.9,2.0,0.0,3.9,20,21,0,41
+Dec 22 2026  9:00AM,2026-11-21,Southwest Region,Cumberland Plateau,Urgent Care,,2026,46,2.4,3.6,0.0,6.1,8,12,0,20
+Dec 22 2026  9:00AM,2026-11-28,Southwest Region,Alleghany,Urgent Care,,2026,47,4.3,8.5,0.0,12.5,53,104,0,154
+Dec 22 2026  9:00AM,2026-12-19,Southwest Region,Alleghany,Urgent Care,,2026,50,3.8,7.0,0.3,11.1,51,93,*,147
+Dec 22 2026  9:00AM,2026-11-14,Out of State,Out of State,Urgent Care,,2026,45,1.2,5.0,0.0,6.1,23,94,0,114
+Dec 22 2026  9:00AM,2026-12-19,Southwest Region,Central Virginia,Urgent Care,,2026,50,4.9,4.5,0.0,9.4,11,10,0,21
+Dec 22 2026  9:00AM,2026-12-05,Southwest Region,Alleghany,Urgent Care,,2026,48,5.7,6.4,0.0,11.7,79,90,0,163
+Dec 22 2026  9:00AM,2026-10-24,Central Region,Chickahominy,Urgent Care,,2026,42,1.7,1.8,0.0,3.5,12,13,0,25
+Dec 22 2026  9:00AM,2026-11-21,Central Region,Chickahominy,Urgent Care,,2026,46,2.3,2.5,0.0,4.6,19,21,0,38
+Dec 22 2026  9:00AM,2026-11-07,Central Region,Central Region,Urgent Care,,2026,44,1.9,3.0,0.0,4.8,151,242,0,393
+Dec 22 2026  9:00AM,2026-11-14,Central Region,Central Region,Urgent Care,,2026,45,1.7,3.3,0.0,5.0,140,266,0,405
+Dec 22 2026  9:00AM,2026-11-21,Central Region,Central Region,Urgent Care,,2026,46,2.5,4.8,0.0,7.2,206,396,0,598
+Dec 22 2026  9:00AM,2026-10-17,Southwest Region,Central Virginia,Urgent Care,,2026,41,2.4,2.9,0.0,5.3,5,6,0,11
+Dec 22 2026  9:00AM,2026-11-21,Southwest Region,Central Virginia,Urgent Care,,2026,46,4.5,3.2,0.0,7.7,10,7,0,17
+Dec 22 2026  9:00AM,2026-12-05,Southwest Region,Central Virginia,Urgent Care,,2026,48,4.9,9.0,0.0,13.8,13,24,0,37
+Dec 22 2026  9:00AM,2026-09-19,Central Region,Henrico,Urgent Care,,2026,37,2.0,0.9,0.0,2.9,42,19,0,61
+Dec 22 2026  9:00AM,2026-10-17,Central Region,Henrico,Urgent Care,,2026,41,1.1,1.7,0.0,2.8,23,36,0,58
+Dec 22 2026  9:00AM,2026-09-05,Southwest Region,Alleghany,Urgent Care,,2026,35,0.6,0.9,0.0,1.5,7,10,0,17
+Dec 22 2026  9:00AM,2026-09-26,Southwest Region,Lenowisco,Urgent Care,,2026,38,0.0,0.0,0.0,0.0,0,0,0,0
+Dec 22 2026  9:00AM,2026-10-03,Southwest Region,Lenowisco,Urgent Care,,2026,39,0.5,0.0,0.0,0.5,*,0,0,*
+Dec 22 2026  9:00AM,2026-10-10,Southwest Region,Lenowisco,Urgent Care,,2026,40,2.5,0.0,0.0,2.5,11,0,0,11
+Dec 22 2026  9:00AM,2026-11-21,Southwest Region,Mount Rogers,Urgent Care,,2026,46,3.7,1.5,0.0,5.2,33,13,0,46
+Dec 22 2026  9:00AM,2026-11-28,Southwest Region,Mount Rogers,Urgent Care,,2026,47,4.3,3.1,0.0,7.4,34,24,0,58
+Dec 22 2026  9:00AM,2026-09-19,Southwest Region,Mount Rogers,Urgent Care,,2026,37,0.4,0.1,0.0,0.6,*,*,0,*
+Dec 22 2026  9:00AM,2026-11-14,Southwest Region,Mount Rogers,Urgent Care,,2026,45,2.5,1.5,0.1,4.1,21,13,*,35
+Dec 22 2026  9:00AM,2026-11-14,Central Region,Richmond,Urgent Care,,2026,45,1.6,2.4,0.0,4.0,21,32,0,53
+Dec 22 2026  9:00AM,2026-10-10,Southwest Region,Mount Rogers,Urgent Care,,2026,40,0.6,0.3,0.0,0.8,*,*,0,6
+Dec 22 2026  9:00AM,2026-09-19,Southwest Region,Pittsylvania-Danville,Urgent Care,,2026,37,0.0,0.0,0.0,0.0,0,0,0,0
+Dec 22 2026  9:00AM,2026-10-10,Southwest Region,Pittsylvania-Danville,Urgent Care,,2026,40,2.8,2.8,0.0,5.6,*,*,0,*
+Dec 22 2026  9:00AM,2026-09-12,Southwest Region,Lenowisco,Urgent Care,,2026,36,1.0,0.0,0.0,1.0,*,0,0,*
+Dec 22 2026  9:00AM,2026-09-19,Southwest Region,Lenowisco,Urgent Care,,2026,37,0.8,0.0,0.0,0.8,*,0,0,*
+Dec 22 2026  9:00AM,2026-11-28,Southwest Region,Lenowisco,Urgent Care,,2026,47,5.5,8.6,0.0,14.1,19,30,0,49
+Dec 22 2026  9:00AM,2026-09-19,Southwest Region,New River,Urgent Care,,2026,37,1.1,0.2,0.0,1.2,7,*,0,8
+Dec 22 2026  9:00AM,2026-12-05,Southwest Region,New River,Urgent Care,,2026,48,4.5,6.3,0.0,10.8,38,54,0,92
+Dec 22 2026  9:00AM,2026-10-03,Southwest Region,Roanoke,Urgent Care,,2026,39,1.4,0.0,0.0,1.4,5,0,0,5
+Dec 22 2026  9:00AM,2026-12-19,Southwest Region,Roanoke,Urgent Care,,2026,50,5.9,6.5,0.0,11.8,27,30,0,54
+Dec 22 2026  9:00AM,2026-09-26,Southwest Region,Central Virginia,Urgent Care,,2026,38,1.4,0.0,0.0,1.4,*,0,0,*
+Dec 22 2026  9:00AM,2026-09-12,Southwest Region,Mount Rogers,Urgent Care,,2026,36,0.4,0.3,0.0,0.7,*,*,0,5
+Dec 22 2026  9:00AM,2026-10-10,Southwest Region,Cumberland Plateau,Urgent Care,,2026,40,1.8,0.0,0.0,1.8,5,0,0,5
+Dec 22 2026  9:00AM,2026-11-07,Southwest Region,Mount Rogers,Urgent Care,,2026,44,1.5,1.1,0.0,2.6,12,9,0,21
+Dec 22 2026  9:00AM,2026-12-19,Southwest Region,Mount Rogers,Urgent Care,,2026,50,4.0,4.8,0.0,8.7,35,42,0,77
+Dec 22 2026  9:00AM,2026-09-05,Southwest Region,New River,Urgent Care,,2026,35,1.4,0.5,0.0,1.8,9,*,0,12
+Dec 22 2026  9:00AM,2026-10-24,Southwest Region,Cumberland Plateau,Urgent Care,,2026,42,3.4,1.2,0.0,4.6,11,*,0,15
+Dec 22 2026  9:00AM,2026-12-12,Southwest Region,Pittsylvania-Danville,Urgent Care,,2026,49,6.5,0.0,0.0,6.5,*,0,0,*
+Dec 22 2026  9:00AM,2026-12-19,Southwest Region,Pittsylvania-Danville,Urgent Care,,2026,50,4.4,2.2,0.0,6.7,*,*,0,*
+Dec 22 2026  9:00AM,2026-09-05,Southwest Region,Southwest Region,Urgent Care,,2026,35,0.9,0.6,0.0,1.4,36,24,0,59
+Dec 22 2026  9:00AM,2026-10-24,Southwest Region,Southwest Region,Urgent Care,,2026,42,1.3,1.5,0.0,2.8,55,61,0,116
+Dec 22 2026  9:00AM,2026-11-14,Southwest Region,Southwest Region,Urgent Care,,2026,45,2.7,2.9,0.1,5.6,121,132,*,254
+Dec 22 2026  9:00AM,2026-12-19,Southwest Region,Southwest Region,Urgent Care,,2026,50,4.8,6.5,0.1,11.3,227,308,*,535
+Dec 22 2026  9:00AM,2026-10-24,Southwest Region,Pittsylvania-Danville,Urgent Care,,2026,42,0.0,3.1,0.0,3.1,0,*,0,*
+Dec 22 2026  9:00AM,2026-10-24,Southwest Region,New River,Urgent Care,,2026,42,1.1,1.9,0.0,3.0,8,14,0,22
+Dec 22 2026  9:00AM,2026-12-12,Southwest Region,New River,Urgent Care,,2026,49,3.1,5.6,0.1,8.4,24,43,*,65
+Dec 22 2026  9:00AM,2026-09-26,Southwest Region,Pittsylvania-Danville,Urgent Care,,2026,38,5.6,2.8,0.0,8.3,*,*,0,*
+Dec 22 2026  9:00AM,2026-10-31,Southwest Region,Pittsylvania-Danville,Urgent Care,,2026,43,0.0,5.6,0.0,5.6,0,*,0,*
+Dec 22 2026  9:00AM,2026-11-21,Southwest Region,Pittsylvania-Danville,Urgent Care,,2026,46,0.0,4.2,0.0,4.2,0,*,0,*
+Dec 22 2026  9:00AM,2026-10-24,Southwest Region,West Piedmont,Urgent Care,,2026,42,0.8,1.3,0.0,2.1,*,*,0,5
+Dec 22 2026  9:00AM,2026-10-17,Southwest Region,West Piedmont,Urgent Care,,2026,41,2.1,1.7,0.0,3.8,5,*,0,9
+Dec 22 2026  9:00AM,2026-11-07,Southwest Region,Roanoke,Urgent Care,,2026,44,2.3,1.9,0.0,4.2,10,8,0,18
+Dec 22 2026  9:00AM,2026-11-14,Southwest Region,Roanoke,Urgent Care,,2026,45,3.3,1.4,0.0,4.7,14,6,0,20
+Dec 22 2026  9:00AM,2026-11-28,Southwest Region,Roanoke,Urgent Care,,2026,47,4.3,5.8,0.0,9.9,17,23,0,39
+Dec 22 2026  9:00AM,2026-12-05,Southwest Region,Roanoke,Urgent Care,,2026,48,4.0,7.0,0.0,10.8,20,35,0,54
+Dec 22 2026  9:00AM,2026-09-05,Eastern Region,Eastern Shore,Urgent Care,,2026,35,0.0,0.0,0.0,0.0,0,0,0,0
+Dec 22 2026  9:00AM,2026-09-26,Eastern Region,Eastern Shore,Urgent Care,,2026,38,0.0,7.1,0.0,7.1,0,*,0,*
+Dec 22 2026  9:00AM,2026-10-31,Eastern Region,Eastern Shore,Urgent Care,,2026,43,5.0,0.0,0.0,5.0,*,0,0,*
+Dec 22 2026  9:00AM,2026-09-12,Southwest Region,Southwest Region,Urgent Care,,2026,36,0.7,0.5,0.0,1.3,30,22,0,51
+Dec 22 2026  9:00AM,2026-11-07,Southwest Region,Southwest Region,Urgent Care,,2026,44,2.6,3.2,0.0,5.7,113,141,*,252
+Dec 22 2026  9:00AM,2026-10-17,Southwest Region,New River,Urgent Care,,2026,41,0.7,1.0,0.0,1.8,5,7,0,12
+Dec 22 2026  9:00AM,2026-09-12,Southwest Region,Pittsylvania-Danville,Urgent Care,,2026,36,0.0,0.0,0.0,0.0,0,0,0,0
+Dec 22 2026  9:00AM,2026-10-17,Southwest Region,Pittsylvania-Danville,Urgent Care,,2026,41,0.0,0.0,0.0,0.0,0,0,0,0
+Dec 22 2026  9:00AM,2026-09-05,Southwest Region,Roanoke,Urgent Care,,2026,35,0.8,1.5,0.0,2.0,*,6,0,8
+Dec 22 2026  9:00AM,2026-11-14,Southwest Region,Pittsylvania-Danville,Urgent Care,,2026,45,3.4,0.0,0.0,3.4,*,0,0,*
+Dec 22 2026  9:00AM,2026-10-24,Eastern Region,Peninsula,Urgent Care,,2026,42,0.7,1.0,0.0,1.6,24,33,0,53
+Dec 22 2026  9:00AM,2026-11-14,Eastern Region,Peninsula,Urgent Care,,2026,45,1.0,2.0,0.0,2.8,35,71,0,103
+Dec 22 2026  9:00AM,2026-12-05,Eastern Region,Peninsula,Urgent Care,,2026,48,1.1,3.5,0.0,4.6,43,135,*,176
+Dec 22 2026  9:00AM,2026-10-31,Southwest Region,Roanoke,Urgent Care,,2026,43,1.8,2.8,0.0,4.7,7,11,0,18
+Dec 22 2026  9:00AM,2026-11-21,Southwest Region,Southwest Region,Urgent Care,,2026,46,3.4,4.9,0.0,8.3,159,225,*,382
+Dec 22 2026  9:00AM,2026-09-26,Southwest Region,Southwest Region,Urgent Care,,2026,38,0.9,0.4,0.0,1.2,33,14,0,47
+Dec 22 2026  9:00AM,2026-09-26,Eastern Region,Virginia Beach,Urgent Care,,2026,38,1.7,1.1,0.0,2.6,68,43,0,108
+Dec 22 2026  9:00AM,2026-10-10,Southwest Region,Southwest Region,Urgent Care,,2026,40,1.3,0.6,0.0,1.9,54,24,0,78
+Dec 22 2026  9:00AM,2026-10-03,Southwest Region,Pittsylvania-Danville,Urgent Care,,2026,39,4.3,4.3,0.0,8.7,*,*,0,*
+Dec 22 2026  9:00AM,2026-10-10,Southwest Region,Roanoke,Urgent Care,,2026,40,1.5,1.5,0.0,2.9,6,6,0,12
+Dec 22 2026  9:00AM,2026-11-28,Southwest Region,Pittsylvania-Danville,Urgent Care,,2026,47,0.0,0.0,0.0,0.0,0,0,0,0
+Dec 22 2026  9:00AM,2026-10-03,Northern Region,Arlington,Urgent Care,,2026,39,1.2,1.2,0.0,2.3,*,*,0,8
+Dec 22 2026  9:00AM,2026-10-24,Northern Region,Arlington,Urgent Care,,2026,42,0.8,2.6,0.0,3.4,*,10,0,13
+Dec 22 2026  9:00AM,2026-12-05,Northern Region,Arlington,Urgent Care,,2026,48,1.9,4.9,0.0,6.7,8,21,0,29
+Dec 22 2026  9:00AM,2026-09-12,Southwest Region,West Piedmont,Urgent Care,,2026,36,0.4,1.1,0.0,1.5,*,*,0,*
+Dec 22 2026  9:00AM,2026-10-17,Northern Region,Prince William,Urgent Care,,2026,41,1.4,1.5,0.1,2.9,31,33,*,66
+Dec 22 2026  9:00AM,2026-10-10,Northwest Region,Blue Ridge,Urgent Care,,2026,40,1.5,1.2,0.3,2.9,5,*,*,10
+Dec 22 2026  9:00AM,2026-09-26,Northwest Region,Lord Fairfax,Urgent Care,,2026,38,1.1,1.2,0.0,2.3,18,20,0,38
+Dec 22 2026  9:00AM,2026-10-03,Northwest Region,Lord Fairfax,Urgent Care,,2026,39,1.1,1.6,0.0,2.7,18,27,0,44
+Dec 22 2026  9:00AM,2026-10-31,Northwest Region,Lord Fairfax,Urgent Care,,2026,43,1.1,3.4,0.0,4.5,19,56,0,74
+Dec 22 2026  9:00AM,2026-11-14,Northwest Region,Lord Fairfax,Urgent Care,,2026,45,1.3,2.7,0.1,3.9,21,44,*,65
+Dec 22 2026  9:00AM,2026-12-19,Northwest Region,Lord Fairfax,Urgent Care,,2026,50,4.4,6.6,0.0,10.8,74,112,0,182
+Dec 22 2026  9:00AM,2026-09-26,Southwest Region,New River,Urgent Care,,2026,38,0.8,0.8,0.0,1.5,5,5,0,10
+Dec 22 2026  9:00AM,2026-10-03,Southwest Region,New River,Urgent Care,,2026,39,1.4,1.0,0.0,2.4,9,6,0,15
+Dec 22 2026  9:00AM,2026-09-26,Northwest Region,Northwest Region,Urgent Care,,2026,38,0.9,0.9,0.0,1.9,55,56,0,110
+Dec 22 2026  9:00AM,2026-09-19,Out of State,Out of State,Urgent Care,,2026,37,1.6,0.5,0.0,2.2,27,9,0,36
+Dec 22 2026  9:00AM,2026-09-26,Southwest Region,West Piedmont,Urgent Care,,2026,38,0.4,0.0,0.0,0.4,*,0,0,*
+Dec 22 2026  9:00AM,2026-10-31,Southwest Region,West Piedmont,Urgent Care,,2026,43,0.9,2.1,0.0,3.0,*,5,0,7
+Dec 22 2026  9:00AM,2026-11-28,Southwest Region,West Piedmont,Urgent Care,,2026,47,5.0,10.0,0.4,14.6,13,26,*,38
+Dec 22 2026  9:00AM,2026-10-03,Out of State,Out of State,Urgent Care,,2026,39,1.2,1.2,0.0,2.4,20,20,0,40
+Dec 22 2026  9:00AM,2026-11-07,Out of State,Out of State,Urgent Care,,2026,44,1.2,4.0,0.1,5.3,22,76,*,100
+Dec 22 2026  9:00AM,2026-12-19,Out of State,Out of State,Urgent Care,,2026,50,2.8,5.5,0.1,8.3,45,90,*,136
