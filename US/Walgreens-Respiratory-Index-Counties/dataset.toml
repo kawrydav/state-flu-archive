@@ -1,0 +1,3 @@
+type = "arcgis_table"
+url = "https://services5.arcgis.com/cd1xypoX1AbRtEm7/arcgis/rest/services/Respiratory_Index_CountyStateData/FeatureServer/0"
+order_by = "CNTY_FIPS"
