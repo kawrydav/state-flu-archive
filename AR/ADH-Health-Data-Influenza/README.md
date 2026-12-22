@@ -4,6 +4,7 @@ Weekly counts of people hospitalized with flu, published by the Arkansas Departm
 
 - **Dashboard:** https://experience.arcgis.com/experience/ed5d59398f074a4382c1417e92a50198
 - **Table we save:** https://services5.arcgis.com/vlhGQkz6fSnofVMD/arcgis/rest/services/Influenza_Date_Table/FeatureServer/0
+- **Source and credit:** Arkansas Department of Health. The table carries no stated license.
 
 ## Why we save it
 

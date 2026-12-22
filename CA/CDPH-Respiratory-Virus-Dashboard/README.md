@@ -5,6 +5,7 @@ RSV figures for the state, its 6 Regional Public Health Office regions, and age 
 
 - **Dataset:** https://data.chhs.ca.gov/dataset/6724b36f-b89e-4fa7-9cbb-290526894511 (also listed on data.ca.gov)
 - **Column descriptions:** [data dictionary](https://data.chhs.ca.gov/dataset/6724b36f-b89e-4fa7-9cbb-290526894511/resource/7b99ad5c-a9f1-45d7-bbea-798581ecac08/download/respiratory-virus-dashboard-data-dictionary.csv)
+- **Source and credit:** California Department of Public Health, via the California Health and Human Services Open Data Portal, under the portal's Terms of Use.
 
 ## Why we save it
 

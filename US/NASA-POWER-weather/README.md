@@ -5,6 +5,7 @@ Daily temperature and humidity at each state's center of population (50 states, 
 
 - **API:** https://power.larc.nasa.gov/api/temporal/daily/point
 - **Points:** [`points.csv`](points.csv), the 2020 Census centers of population
+- **Source and credit:** The data was obtained from the National Aeronautics and Space Administration (NASA) Langley Research Center's Prediction Of Worldwide Energy Resources (POWER) project, funded through the NASA Earth Science Division. The data was obtained from the POWER Project's Daily API (version v2.10.6 when this was written) on the dates in each snapshot's file name. NASA asks users to [cite POWER](https://power.larc.nasa.gov/docs/referencing/) this way.
 
 ## Why we save it
 

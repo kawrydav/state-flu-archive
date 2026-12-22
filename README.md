@@ -19,6 +19,12 @@ It is a companion to [flusight-locale-models](https://github.com/kawrydav/flusig
 
 A dataset is only added if its past versions can't be found elsewhere.
 
+## Credit and removal
+
+Each dataset belongs to the agency that publishes it, named under "Source and credit" in its README. Please credit them
+if you use the data. The copies are kept for research on flu forecasting. Only data published for the public is saved here.
+If you publish one of these datasets and would like it removed or credited differently, please open an issue.
+
 ## How it's organized
 
 A dataset covering every state at once goes under `US/`.

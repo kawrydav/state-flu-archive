@@ -5,6 +5,7 @@ from its syndromic surveillance system (ESSENCE).
 
 - **Dataset:** https://data.virginia.gov/dataset/c03a69e8-be1c-4fc1-bf83-36f7e136525c ("Detailed Respiratory Emergency Department Visits Public Use Dataset")
 - **File we save:** `t_resp_weekly_fips_zeropadded_allvisits.csv`
+- **Source and credit:** Virginia Department of Health, via the Virginia Open Data Portal. The portal lists no license for this dataset.
 
 ## Why we save it
 
