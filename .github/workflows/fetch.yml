@@ -1,10 +1,11 @@
 name: Fetch state data
 
 on:
-  schedule:   # UTC. In winter: 9:17 AM, 1:47 PM and 9:17 PM Eastern
+  schedule:   # UTC. In winter: 9:17 AM, 1:47 PM and 9:17 PM Eastern. GitHub often starts these late, or skips one.
     - cron: "17 14 * * *"
     - cron: "47 18 * * *"
     - cron: "17 2 * * *"
+    - cron: "7,37 16-23 * * 3"   # Wednesdays every 30 minutes, 10 AM - 5:30 PM Central: Arkansas updates around 11 AM Central
   workflow_dispatch:   # the "Run workflow" button
   push:                # every change: check that fetching and saving would work, without saving
     branches: [main]
