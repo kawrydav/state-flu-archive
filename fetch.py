@@ -126,6 +126,8 @@ def csv_file(source):
     if "ckan_resource" in source:   # the portal's record of when the file was last replaced
         info = get_json(source["ckan_resource"])
         updated = datetime.fromisoformat(info["result"]["last_modified"]).replace(tzinfo=timezone.utc)
+    if "socrata_view" in source:   # the same, for portals such as data.cdc.gov
+        updated = datetime.fromtimestamp(get_json(source["socrata_view"])["rowsUpdatedAt"], timezone.utc)
     return rows, updated
 
 

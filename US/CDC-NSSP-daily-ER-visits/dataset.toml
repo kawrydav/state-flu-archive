@@ -1,0 +1,6 @@
+type = "csv_file"
+url = "https://data.cdc.gov/resource/vjzj-u7u8.csv?$select=date,pathogen,geography,percent_visits&$order=date%20DESC,pathogen,geography&$limit=13000"
+socrata_view = "https://data.cdc.gov/api/views/vjzj-u7u8.json"
+date_column = "date"
+date_format = "%Y-%m-%dT%H:%M:%S.%f"
+keep_weeks = 8   # older days rarely change much and can be downloaded again at any time
